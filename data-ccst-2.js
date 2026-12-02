@@ -1,13 +1,13 @@
-// CCST Networking (Cisco 100-150), part 2: Cisco NetAcad course modules 15 to 26.
+// CCST Networking (Cisco 100-150), part 2: levels 48-59.
 // Written in our own words from Cisco's public CCST Networking exam topics. Nothing here is copied
 // from course text. Levels 48-59; one level per module, in course order.
 // q: [question, [options...], correctIndex, why]  (answer at index 0, shuffled when shown)
 (function(){
-const S5="Part 5 · Modules 15–17", S6="Part 6 · Modules 18–20", S7="Part 7 · Modules 21–23", S8="Part 8 · Modules 24–26";
+const S5="Part 5 · Transport and services", S6="Part 6 · Design, cloud and numbers", S7="Part 7 · Switching and subnets", S8="Part 8 · Resolution and TCP";
 const D1="1 Standards & concepts", D2="2 Addressing", D4="4 Infrastructure", D5="5 Diagnosing problems";
 const L=[
 /* ================= Part 5 ================= */
-{d:48,track:"ccst",dom:D1,grp:S5,mod:15,min:30,title:"TCP and UDP: reliable delivery, fast delivery and port numbers",
+{d:48,track:"ccst",dom:D1,grp:S5,mod:15,min:30,title:"Reliable or fast: TCP, UDP and port numbers",
 pts:[
 "Two ways to deliver|An application picks TCP or UDP to carry its data. TCP is like a tracked parcel: it sets up a connection, numbers every piece, confirms delivery and resends anything lost. UDP is like dropping postcards in a mailbox: no setup, no tracking and nothing resent.",
 "Why anyone picks UDP|All that tracking costs time. Live voice, video calls and online games would rather lose a scrap of data than wait for a resend, so they use UDP. Quick one-question lookups, like most DNS queries, use it too.",
@@ -25,7 +25,7 @@ q:[
 ["Which statement describes UDP?",["It sends without setting up a connection and does not confirm delivery","It sets up a connection before sending any data","It resends segments that are lost","It puts out-of-order segments back in order"],0,"UDP is connectionless and does not track delivery. The others describe TCP."],
 ["Which port number is used by DNS?",["53","25","110","443"],0,"DNS uses port 53."]]},
 
-{d:49,track:"ccst",dom:D1,grp:S5,mod:16,min:40,title:"Application layer services: web, email, file transfer, remote access and time",
+{d:49,track:"ccst",dom:D1,grp:S5,mod:16,min:40,title:"Everyday services: web, email, file transfer, remote access and time",
 pts:[
 "Web|HTTP moves web pages between a browser and a server. HTTPS is the same thing encrypted, so nobody else on the network can read or change what is sent. Check for https before typing a password.",
 "Email|SMTP sends mail: from your app to your mail server, and between mail servers. To read it, POP3 downloads messages to one device and usually removes them from the server. IMAP leaves them on the server and keeps every device in sync.",
@@ -43,7 +43,7 @@ q:[
 ["A mail app downloads messages to one computer and they disappear from the server. Which protocol is it most likely using?",["POP3","IMAP","SMTP","HTTPS"],0,"POP3 typically downloads and removes mail from the server."],
 ["Which service turns a website name into an IP address?",["DNS","DHCP","NTP","SMTP"],0,"DNS resolves names to addresses."]]},
 
-{d:50,track:"ccst",dom:D5,grp:S5,mod:17,min:40,title:"Network testing utilities: ipconfig, ping, tracert and nslookup",
+{d:50,track:"ccst",dom:D5,grp:S5,mod:17,min:40,title:"Testing tools: ipconfig, ping, tracert and nslookup",
 pts:[
 "See your settings|On Windows, ipconfig shows the IP address, mask and default gateway. ipconfig /all adds the MAC address, the DHCP server and the DNS servers. On Linux use ip address (ip a). On a Mac, ifconfig.",
 "ping|ping sends ICMP echo requests and waits for echo replies. A reply proves the path works both ways and shows the round-trip time. Work outward: ping 127.0.0.1, then your own address, then the default gateway, then something on the internet.",
@@ -62,7 +62,7 @@ q:[
 ["On a Linux computer, which command shows the IP addresses on its interfaces?",["ip address","ipconfig /all","tracert","nslookup"],0,"Linux uses ip address (or ip a). ipconfig is the Windows command."]]},
 
 /* ================= Part 6 ================= */
-{d:51,track:"ccst",dom:D1,grp:S6,mod:18,min:40,title:"Network design: network sizes, topologies and the three-layer model",
+{d:51,track:"ccst",dom:D1,grp:S6,mod:18,min:40,title:"Planning a network: sizes, topologies and layers",
 pts:[
 "Sizes of network|PAN: around one person, like a phone and earbuds. LAN: one home or building. WLAN: a LAN over Wi-Fi. CAN: several buildings on one campus. MAN: across a city. WAN: across long distances, linking sites through a provider. The internet is the largest WAN.",
 "Topologies|Star: every device cables back to a central switch, which is how most networks are built today. Mesh: devices link to several others, so there are backup paths. Bus and ring are older layouts. Physical topology is how the cables run; logical topology is how the data flows.",
@@ -80,7 +80,7 @@ q:[
 ["What is the main weakness of a star topology?",["If the central switch fails, every device on it loses its connection","It needs a cable between every pair of devices","Data must travel around a loop","It cannot use Ethernet"],0,"The central device is a single point of failure."],
 ["A university connects the networks of several buildings on its grounds. What type of network is this?",["CAN","PAN","MAN","WLAN"],0,"A campus area network links buildings on one site."]]},
 
-{d:52,track:"ccst",dom:D1,grp:S6,mod:19,min:30,title:"Cloud and virtualization: hypervisors, IaaS, PaaS, SaaS and deployment models",
+{d:52,track:"ccst",dom:D1,grp:S6,mod:19,min:30,title:"Virtual machines and the cloud: IaaS, PaaS and SaaS",
 pts:[
 "Virtualization|Virtualization lets one physical server run several virtual machines (VMs), each with its own operating system. Software called a hypervisor shares out the processor, memory and storage. Fewer physical boxes means less power, space and cost.",
 "Two kinds of hypervisor|Type 1 runs directly on the hardware, called bare metal, and is what data centers use. Type 2 runs as an app on a normal operating system, like running a Linux VM on your laptop for a lab.",
@@ -98,7 +98,7 @@ q:[
 ["What is a main benefit of server virtualization?",["Fewer physical servers, saving power, space and cost","Every VM gets its own physical network card","Servers no longer need operating systems","It removes the need for backups"],0,"Several VMs share one physical machine."],
 ["What does on-premises mean?",["The organization owns and runs the hardware at its own site","The software is rented by the month","The servers are shared with other companies","The apps run only in a browser"],0,"On-premises means the equipment is in the organization's own building."]]},
 
-{d:53,track:"ccst",dom:D2,grp:S6,mod:20,min:40,title:"Number systems: binary, decimal and hexadecimal",
+{d:53,track:"ccst",dom:D2,grp:S6,mod:20,min:40,title:"Counting like a computer: binary and hexadecimal",
 pts:[
 "Binary place values|Each bit in an octet has a place value. From left to right: 128, 64, 32, 16, 8, 4, 2, 1. Add up the places that hold a 1. 11000000 is 128 + 64 = 192. All eight ones is 255.",
 "Decimal to binary|Start at 128 and work right. If the number is at least the place value, write 1 and subtract it; otherwise write 0. For 65: 0 for 128, 1 for 64 (leaving 1), then 0s until the last place, which is 1. So 65 is 01000001.",
@@ -117,7 +117,7 @@ q:[
 ["Why is the mask 255.255.255.0 written as /24?",["In binary it is 24 ones followed by 8 zeros","It allows 24 hosts","It uses two to four octets","It was the 24th mask defined"],0,"The number after the slash counts the 1 bits in the mask."]]},
 
 /* ================= Part 7 ================= */
-{d:54,track:"ccst",dom:D4,grp:S7,mod:21,min:40,title:"Ethernet switching: duplex, auto-MDIX, VLANs and trunks",
+{d:54,track:"ccst",dom:D4,grp:S7,mod:21,min:40,title:"Switch features: duplex, VLANs and trunks",
 pts:[
 "Duplex|Full duplex sends and receives at the same time. Half duplex takes turns. Modern switch ports run full duplex. If one end is set to full and the other to half, called a duplex mismatch, the link still works but it is slow and drops data.",
 "Automatic settings|Ports normally agree on speed and duplex by themselves (auto-negotiation). Auto-MDIX lets a port work with either a straight-through or a crossover cable, so the cable type rarely matters anymore.",
@@ -135,7 +135,7 @@ q:[
 ["One cable between two switches must carry traffic for several VLANs. What is that link called?",["A trunk","An access link","A crossover","A loopback"],0,"Trunks carry multiple VLANs."],
 ["Why might an office put its guest Wi-Fi on its own VLAN?",["To keep guest traffic apart from staff devices","To make the guest Wi-Fi faster than wired","To give guests public IP addresses","To avoid needing a router"],0,"Separate VLANs keep the groups on separate networks."]]},
 
-{d:55,track:"ccst",dom:D4,grp:S7,mod:22,min:30,title:"The network layer: what IP promises, TTL and how a host picks a path",
+{d:55,track:"ccst",dom:D4,grp:S7,mod:22,min:30,title:"Packets on the move: what IP promises, and TTL",
 pts:[
 "What IP promises|IP is connectionless: nothing is set up before sending. It is best effort: it does not guarantee delivery. And it is media independent: it works the same over copper, fiber or Wi-Fi. If reliability is needed, TCP adds it on top.",
 "Time to Live|Each IPv4 packet carries a TTL number. Every router lowers it by one, and at zero the packet is thrown away. That stops a packet caught in a loop from circling forever. traceroute uses this on purpose to find each hop.",
@@ -153,7 +153,7 @@ q:[
 ["Why does the IPv4 header have a TTL field?",["To stop packets from looping forever","To measure download speed","To store the sender's MAC address","To encrypt the packet"],0,"TTL puts a limit on how many routers a packet can cross."],
 ["Which kind of address does IPv6 not have?",["Broadcast","Unicast","Multicast","Anycast"],0,"IPv6 replaced broadcast with multicast."]]},
 
-{d:56,track:"ccst",dom:D2,grp:S7,mod:23,min:40,title:"IPv4 address structure: network and broadcast addresses, host counts and classes",
+{d:56,track:"ccst",dom:D2,grp:S7,mod:23,min:40,title:"Carving up IPv4: network, broadcast and host counts",
 pts:[
 "Network and broadcast addresses|In every network, the address with all host bits set to 0 is the network address, which names the network itself. The address with all host bits set to 1 is the broadcast address. Neither can be given to a device. For 192.168.10.0/24 they are .0 and .255.",
 "Counting hosts|Usable hosts = 2 to the power of the host bits, minus 2. A /24 has 8 host bits: 256 − 2 = 254. A /25 has 7: 126. A /26 has 6: 62. A /30 has 2: only 2 hosts, which is just right for a link between two routers.",
@@ -172,7 +172,7 @@ q:[
 ["What happens when you borrow one more host bit for the network part?",["The number of subnets doubles and each holds half as many hosts","Each subnet holds twice as many hosts","The broadcast address disappears","The address becomes IPv6"],0,"Every borrowed bit doubles the subnets and halves their size."]]},
 
 /* ================= Part 8 ================= */
-{d:57,track:"ccst",dom:D4,grp:S8,mod:24,min:40,title:"Address resolution: ARP problems and IPv6 Neighbor Discovery",
+{d:57,track:"ccst",dom:D4,grp:S8,mod:24,min:40,title:"ARP's weak spots and IPv6 Neighbor Discovery",
 pts:[
 "ARP in one breath|IPv4 devices use ARP to learn the MAC address for an IP address on the local network: a broadcast question, a direct answer, and a cache entry that expires after a while.",
 "Where ARP falls short|Every ARP request is a broadcast, so big networks get noisy. ARP also believes any reply. An attacker can send fake replies that tie the gateway's IP address to their own MAC address. That is ARP spoofing, or poisoning, and it puts them in the middle of other people's traffic.",
@@ -190,7 +190,7 @@ q:[
 ["Which message does an IPv6 router send to announce itself and its network prefix?",["Router Advertisement","Neighbor Solicitation","Router Solicitation","Neighbor Advertisement"],0,"Routers advertise. Hosts solicit."],
 ["When an IPv6 device looks for a neighbor's MAC address, how does it send the question?",["As a multicast","As a broadcast to every device","As a unicast to the default gateway","Through the DNS server"],0,"IPv6 has no broadcast, so Neighbor Discovery uses multicast."]]},
 
-{d:58,track:"ccst",dom:D1,grp:S8,mod:25,min:40,title:"IP addressing services: how DNS works, record types, DHCP relay and SLAAC",
+{d:58,track:"ccst",dom:D1,grp:S8,mod:25,min:40,title:"Behind the names: DNS lookups, records, DHCP relay and SLAAC",
 pts:[
 "How DNS finds a name|Your device checks its own cache first. If the answer isn't there, it asks a DNS server, which works down the hierarchy: the root servers, then the top-level domain servers such as .com or .org, then the server for that domain. The answer is cached for next time.",
 "Record types|A record: a name to an IPv4 address. AAAA: a name to an IPv6 address. MX: which server accepts mail for a domain. CNAME: an alias that points to another name. NS: which servers hold the domain's records.",
@@ -208,7 +208,7 @@ q:[
 ["Which record makes www.example.com an alias for another name?",["CNAME","AAAA","MX","NS"],0,"A CNAME points one name at another."],
 ["In stateless DHCPv6, what does the DHCPv6 server provide?",["Extra settings, such as DNS servers, while the device makes its own address","The device's IPv6 address","The device's MAC address","Nothing; no server is used"],0,"Stateless means the server keeps no record of addresses, only hands out extras."]]},
 
-{d:59,track:"ccst",dom:D1,grp:S8,mod:26,min:40,title:"The transport layer: segments, sockets, the three-way handshake and flow control",
+{d:59,track:"ccst",dom:D1,grp:S8,mod:26,min:40,title:"Inside a TCP conversation: handshake, sockets and flow control",
 pts:[
 "Segments and ports|The transport layer cuts data into segments and labels each one with a source and destination port. That lets one device run a browser, email and a game at the same time and keep each one's data apart.",
 "Port ranges and sockets|Well-known ports, 0 to 1023, belong to common services. Registered ports run from 1024 to 49151. Dynamic ports, 49152 to 65535, are picked by clients for their side of each conversation. An IP address plus a port is a socket, such as 192.168.1.20:52144.",
@@ -226,8 +226,5 @@ q:[
 ["Which TCP flag is used to end a connection normally?",["FIN","SYN","PSH","URG"],0,"FIN signals that a side has finished sending."],
 ["How does one PC keep the data for its browser and its email app apart?",["Each application uses its own port number","Each application gets its own IP address","Each application uses a different cable","The router sorts them by MAC address"],0,"Port numbers tell the transport layer which app each segment belongs to."]]}
 ];
-const M=window.CCST_MODULES||(window.CCST_MODULES=[null]);
-Object.assign(M,{15:"TCP and UDP",16:"Application Layer Services",17:"Network Testing Utilities",18:"Network Design",19:"Cloud and Virtualization",20:"Number Systems",
-  21:"Ethernet Switching",22:"Network Layer",23:"IPv4 Address Structure",24:"Address Resolution",25:"IP Addressing Services",26:"Transport Layer"});
 L.forEach(d=>window.DAYS.push(d));
 })();

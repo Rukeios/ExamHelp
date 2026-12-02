@@ -1,13 +1,14 @@
-// CCST Networking (Cisco 100-150), part 1: Cisco NetAcad course modules 1 to 14.
+// CCST Networking (Cisco 100-150), part 1: levels 34-47.
 // Written in our own words from Cisco's public CCST Networking exam topics. Nothing here is copied
-// from course text. Levels 34-47; one level per module, in the order a class covers them.
+// from any course. Levels run in a beginner-friendly order that also lines up with Cisco's NetAcad
+// CCST course for learners taking it (mod = the matching course module, internal only, never shown).
 // q: [question, [options...], correctIndex, why]  (answer at index 0, shuffled when shown)
 (function(){
-const S1="Part 1 · Modules 1–4", S2="Part 2 · Modules 5–7", S3="Part 3 · Modules 8–11", S4="Part 4 · Modules 12–14";
+const S1="Part 1 · Network basics", S2="Part 2 · How devices talk", S3="Part 3 · IP addressing", S4="Part 4 · Between networks";
 const D1="1 Standards & concepts", D2="2 Addressing", D3="3 Endpoints & media", D4="4 Infrastructure";
 const L=[
 /* ================= Session 1 ================= */
-{d:34,track:"ccst",dom:D1,grp:S1,mod:1,min:30,title:"Communication in a connected world: network types, bits, bandwidth and throughput",
+{d:34,track:"ccst",dom:D1,grp:S1,mod:1,min:30,title:"Networks, bits and speed: bandwidth vs throughput",
 pts:[
 "Networks come in sizes|A network is two or more devices that can exchange data. A home network links a few devices, a small office network links a business, and the internet links networks to other networks all over the world. Nobody owns the internet. It is a network of networks.",
 "Everything is bits|Computers store and send everything as bits: ones and zeros. Eight bits make a byte. A photo, a text and a video call are all just long runs of bits by the time they hit the wire.",
@@ -25,7 +26,7 @@ q:[
 ["Data is travelling over Wi-Fi. What form does the signal take?",["Radio waves","Electrical pulses","Pulses of light","Sound waves"],0,"Wireless networks send bits as radio waves."],
 ["Many people in an office start video calls at once and everything slows down. Which measure dropped?",["Throughput","Bandwidth","The number of bits in a byte","The size of the files"],0,"The link's capacity (bandwidth) did not change. Congestion lowered what actually gets through."]]},
 
-{d:35,track:"ccst",dom:D1,grp:S1,mod:2,min:30,title:"Network components, types and connections: clients, servers and how you reach the internet",
+{d:35,track:"ccst",dom:D1,grp:S1,mod:2,min:30,title:"Who asks and who answers: clients, servers and getting online",
 pts:[
 "Clients ask, servers answer|A client is a device or program that requests something, like your browser asking for a page. A server is the one that provides it, like the web server that sends the page. One computer can be a client for one thing and a server for another.",
 "Peer-to-peer|In a peer-to-peer network there is no dedicated server. Each computer shares directly with the others. It is cheap and easy for a handful of devices, but it has no central control, weaker security and does not scale.",
@@ -43,7 +44,7 @@ q:[
 ["Which item is an end device?",["A smartphone","A router","A wireless access point","A switch"],0,"A phone is where messages start and finish. The others move traffic along."],
 ["What does an ISP provide?",["A connection from your network to the internet","The websites you visit","The IP addresses inside your home only","The Wi-Fi password for your router"],0,"An ISP links your network to the internet."]]},
 
-{d:36,track:"ccst",dom:D3,grp:S1,mod:3,min:30,title:"Wireless and mobile networks: cellular, Wi-Fi, Bluetooth, NFC and GPS",
+{d:36,track:"ccst",dom:D3,grp:S1,mod:3,min:30,title:"Going wireless: cellular, Wi-Fi, Bluetooth, NFC and GPS",
 pts:[
 "Cellular|Phones reach the carrier's network through cell towers. Each generation is faster: 4G made mobile video normal, and 5G adds more speed and less delay. Cellular covers miles and usually comes with a data plan.",
 "Wi-Fi|Wi-Fi connects devices to a local network through an access point or wireless router. It covers a home or an office, not a city, and it does not use your cellular data.",
@@ -61,7 +62,7 @@ q:[
 ["Compared with 4G, what does 5G mainly offer?",["Higher speeds and lower delay","Longer range from each tower in all cases","No need for cell towers","Free data use"],0,"5G is built for more speed and less latency."],
 ["Why would you connect a phone to home Wi-Fi rather than stay on cellular?",["It avoids using the mobile data plan","Wi-Fi reaches farther than cellular","Wi-Fi works without a router","Cellular cannot open websites"],0,"Wi-Fi traffic goes over your home internet, so it does not count against the cellular data plan."]]},
 
-{d:37,track:"ccst",dom:D3,grp:S1,mod:4,min:40,title:"Build a home network: the home router, Wi-Fi bands and first-time setup",
+{d:37,track:"ccst",dom:D3,grp:S1,mod:4,min:40,title:"Setting up a home router and its Wi-Fi",
 pts:[
 "One box, several jobs|A home router is really four devices in one case: a router that connects your network to the ISP, a small switch for wired ports, a wireless access point, and usually a DHCP server that hands out addresses.",
 "2.4 GHz vs 5 GHz|The 2.4 GHz band reaches farther and gets through walls better, but it is slower and crowded: microwaves, cordless phones and Bluetooth all share it. The 5 GHz band is faster and cleaner, but its range is shorter.",
@@ -80,7 +81,7 @@ q:[
 ["Which wireless security setting should you choose on a new home router?",["WPA2 or WPA3 with a strong passphrase","WEP","Open, with a hidden SSID","WPA with the default key"],0,"WPA2 and WPA3 are the current options. WEP and open networks are not safe."]]},
 
 /* ================= Session 2 ================= */
-{d:38,track:"ccst",dom:D1,grp:S2,mod:5,min:40,title:"Communication principles: protocols, standards and the OSI and TCP/IP models",
+{d:38,track:"ccst",dom:D1,grp:S2,mod:5,min:40,title:"Rules of the road: protocols, standards, OSI and TCP/IP",
 pts:[
 "Protocols are the rules|A protocol is an agreed set of rules for a conversation: the format of the message, its size, the timing, how it is addressed and how it is confirmed. Two devices can only talk if they follow the same protocol.",
 "Standards make brands work together|Open standards let equipment from different makers work together. The IETF publishes internet standards as RFCs. The IEEE publishes the 802 standards for Ethernet (802.3) and Wi-Fi (802.11).",
@@ -98,7 +99,7 @@ q:[
 ["Why do open standards matter in networking?",["Devices from different manufacturers can work together","They make every network use the same password","They remove the need for IP addresses","They guarantee the fastest possible speed"],0,"Standards mean a laptop from one company can talk to a router from another."],
 ["TCP and UDP operate at which OSI layer?",["Transport","Network","Data Link","Application"],0,"TCP and UDP are Layer 4 protocols."]]},
 
-{d:39,track:"ccst",dom:D3,grp:S2,mod:6,min:30,title:"Network media: twisted pair, coaxial and fiber-optic cable",
+{d:39,track:"ccst",dom:D3,grp:S2,mod:6,min:30,title:"Cables and connectors: copper, coax and fiber",
 pts:[
 "Twisted pair|The everyday Ethernet cable: eight copper wires twisted into four pairs, ending in an RJ-45 connector. The twists cancel out interference. Unshielded twisted pair (UTP) is the most common, and a single run is good for 100 meters.",
 "Coaxial|One copper core wrapped in insulation and a metal shield. It carries cable TV and cable internet from the provider to your modem.",
@@ -116,7 +117,7 @@ q:[
 ["How many copper wires are inside a standard Ethernet twisted-pair cable?",["8","4","2","6"],0,"Eight wires arranged as four twisted pairs."],
 ["You need to connect a desktop PC to a wall jack 3 meters away. What is the usual choice?",["A UTP patch cable","A fiber-optic cable","A coaxial cable","A serial cable"],0,"Short runs to a desk use ordinary twisted-pair patch cables."]]},
 
-{d:40,track:"ccst",dom:D4,grp:S2,mod:7,min:40,title:"The access layer: Ethernet frames, MAC addresses, hubs and switches",
+{d:40,track:"ccst",dom:D4,grp:S2,mod:7,min:40,title:"Inside the switch: frames, MAC addresses and flooding",
 pts:[
 "Wrapping the data|On the way out, data gets wrapped layer by layer. An IP packet with IP addresses is placed inside an Ethernet frame with MAC addresses. This wrapping is called encapsulation. The receiver unwraps it in the reverse order.",
 "MAC addresses|Every network adapter has a MAC address burned in at the factory: 48 bits, written as 12 hexadecimal digits. The first half identifies the manufacturer. It is the address used inside the local network.",
@@ -135,7 +136,7 @@ q:[
 ["Which addresses are found in an Ethernet frame header?",["Source and destination MAC addresses","Source and destination IP addresses","Source and destination port numbers","The SSID and passphrase"],0,"The frame header carries MAC addresses. IP addresses are in the packet inside it."]]},
 
 /* ================= Session 3 ================= */
-{d:41,track:"ccst",dom:D2,grp:S3,mod:8,min:40,title:"The Internet Protocol: IPv4 addresses, the network part, the host part and the subnet mask",
+{d:41,track:"ccst",dom:D2,grp:S3,mod:8,min:40,title:"Reading an IPv4 address: network part, host part and mask",
 pts:[
 "What an IPv4 address is|A logical address that identifies a device on a network. It is 32 bits long, written as four numbers from 0 to 255 separated by dots, such as 192.168.1.10. Each number is one octet, which is 8 bits.",
 "Two parts in one address|Part of the address names the network and the rest names the host on it. Think of a street name and a house number. Every device on the same network shares the network part and has its own host part.",
@@ -153,7 +154,7 @@ q:[
 ["With the mask 255.255.0.0, which part of 172.16.5.9 is the host part?",["5.9","172.16","9","16.5.9"],0,"The mask covers the first two octets, so the last two are the host part."],
 ["Which of these is a valid IPv4 address?",["10.0.0.254","10.0.0.256","10.0.254","10.0.0.0.1"],0,"It needs exactly four octets, each from 0 to 255."]]},
 
-{d:42,track:"ccst",dom:D2,grp:S3,mod:9,min:40,title:"IPv4 and network segmentation: unicast, broadcast, multicast, private and public addresses",
+{d:42,track:"ccst",dom:D2,grp:S3,mod:9,min:40,title:"Who gets the message: broadcast, private and special addresses",
 pts:[
 "Three ways to send|Unicast goes to one device. Broadcast goes to every device on the local network. Multicast goes to a group that asked to receive it, such as a video stream.",
 "Private addresses|Three ranges are set aside for use inside private networks and are not routed on the internet: 10.0.0.0/8, 172.16.0.0 to 172.31.255.255, and 192.168.0.0/16. Anyone can use them, which is why most home networks start with 192.168.",
@@ -171,7 +172,7 @@ q:[
 ["Why can millions of homes all use 192.168.1.x addresses at once?",["Private addresses are reused inside each network and are not routed on the internet","Each home buys the range from its ISP","The addresses are changed by the switch","Home networks do not use IP"],0,"Private ranges can be reused by anyone because they stay inside the local network."],
 ["What is one benefit of splitting a large network into smaller networks?",["Fewer devices receive each broadcast","Every device gets a public address","Cables can be longer","MAC addresses are no longer needed"],0,"Smaller networks mean smaller broadcast domains and less broadcast traffic."]]},
 
-{d:43,track:"ccst",dom:D2,grp:S3,mod:10,min:40,title:"IPv6 addressing: why it exists, the format and the two shortening rules",
+{d:43,track:"ccst",dom:D2,grp:S3,mod:10,min:40,title:"IPv6: long addresses and how to shorten them",
 pts:[
 "Why IPv6|IPv4 has about 4.3 billion addresses, and the world ran out of new ones. IPv6 addresses are 128 bits long, which gives more addresses than anyone could use.",
 "The format|An IPv6 address is 32 hexadecimal digits in eight groups of four, separated by colons. Each group is 16 bits. Hexadecimal uses 0 to 9 and a to f.",
@@ -189,7 +190,7 @@ q:[
 ["How is the group 0a00 correctly shortened?",["a00","a","0a","It cannot be shortened"],0,"Only the leading zero is dropped. The trailing zeros are part of the value."],
 ["Which number system is used to write IPv6 addresses?",["Hexadecimal","Decimal","Binary","Octal"],0,"IPv6 uses hexadecimal digits: 0 to 9 and a to f."]]},
 
-{d:44,track:"ccst",dom:D1,grp:S3,mod:11,min:30,title:"Dynamic addressing with DHCP: static vs dynamic, and the four-step handshake",
+{d:44,track:"ccst",dom:D1,grp:S3,mod:11,min:30,title:"Automatic addresses: static vs DHCP and the DORA handshake",
 pts:[
 "Static vs dynamic|A static address is typed in by hand and never changes. It suits servers, printers and routers that others need to find in the same place. A dynamic address is handed out automatically by DHCP, which suits everything else.",
 "What DHCP hands out|A DHCP server gives each device an IP address, a subnet mask, a default gateway and DNS server addresses. The address is leased for a set time and goes back in the pool when the lease runs out.",
@@ -208,7 +209,7 @@ q:[
 ["In a home network, which device usually acts as the DHCP server?",["The home router","The ISP's web server","Each laptop","The network printer"],0,"The home router normally runs the DHCP service."]]},
 
 /* ================= Session 4 ================= */
-{d:45,track:"ccst",dom:D4,grp:S4,mod:12,min:30,title:"Gateways to other networks: the default gateway and NAT",
+{d:45,track:"ccst",dom:D4,grp:S4,mod:12,min:30,title:"The way out: default gateway and NAT",
 pts:[
 "The router is the door|A router sits on the edge between networks. Each of its interfaces is on a different network. For the devices on a network, the router's interface on that network is their default gateway, the door to everywhere else.",
 "Two sides of a home router|The inside (LAN) interface has a private address, such as 192.168.1.1, and that is the gateway for your devices. The outside (WAN) interface gets a public address from the ISP.",
@@ -226,7 +227,7 @@ q:[
 ["Why can private addresses not be used directly on the internet?",["Internet routers do not route private address ranges","They are slower than public addresses","They are too long","They only work over Wi-Fi"],0,"Private ranges are reused everywhere, so they are not routed on the internet."],
 ["Which benefit does NAT provide?",["It conserves public IPv4 addresses","It increases bandwidth","It removes the need for a router","It assigns MAC addresses"],0,"Many private devices share one public address."]]},
 
-{d:46,track:"ccst",dom:D4,grp:S4,mod:13,min:40,title:"The ARP process: matching IP addresses to MAC addresses",
+{d:46,track:"ccst",dom:D4,grp:S4,mod:13,min:40,title:"Matching IP to MAC: how ARP works",
 pts:[
 "Two addresses, two jobs|The IP address says where the message is finally going and stays the same for the whole trip. The MAC address says which device gets the frame on this one hop, and it changes at every router.",
 "What ARP does|A device knows the IP address it wants but needs the matching MAC address to build the frame. It broadcasts an ARP request: who has this IP? The owner replies directly with its MAC address.",
@@ -244,7 +245,7 @@ q:[
 ["As a packet crosses several routers, which address stays the same from start to finish?",["The destination IP address","The destination MAC address","The source MAC address","Both MAC addresses"],0,"IP addresses stay the same end to end. MAC addresses change at each hop."],
 ["A PC wants to reach another PC on its own network and has its IP address. Whose MAC address does it ask for with ARP?",["The other PC's","The default gateway's","The switch's","The DHCP server's"],0,"For a local destination the device resolves the destination's own MAC address."]]},
 
-{d:47,track:"ccst",dom:D4,grp:S4,mod:14,min:40,title:"Routing between networks: what routers do and how they choose a path",
+{d:47,track:"ccst",dom:D4,grp:S4,mod:14,min:40,title:"How routers pick a path: routing tables and default routes",
 pts:[
 "Why routers exist|Switches move frames inside one network. To get from one network to another you need a router. A router reads the destination IP address of each packet and forwards it toward the right network.",
 "The routing table|A router keeps a list of the networks it knows and which interface or next router leads to each. If a packet's destination is not in the table and there is no default route, the router drops it.",
@@ -262,6 +263,5 @@ q:[
 ["How do routers learn dynamic routes?",["By exchanging information with other routers using a routing protocol","By reading MAC addresses from frames","From the DHCP server","From each PC's ARP cache"],0,"Routing protocols let routers share the networks they know about."],
 ["On a home router, where does the default route point?",["Toward the ISP","Toward the wireless printer","Toward the newest device","Toward the loopback address"],0,"Everything not on the home network is sent to the ISP."]]}
 ];
-window.CCST_MODULES=[null,"Communication in a Connected World","Network Components, Types, and Connections","Wireless and Mobile Networks","Build a Home Network","Communication Principles","Network Media","The Access Layer","The Internet Protocol","IPv4 and Network Segmentation","IPv6 Addressing Formats and Rules","Dynamic Addressing with DHCP","Gateways to Other Networks","The ARP Process","Routing Between Networks"];
 L.forEach(d=>window.DAYS.push(d));
 })();

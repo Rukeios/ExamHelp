@@ -3,6 +3,14 @@
 // tag: "feature" | "content" | "fix" | "balance"
 window.PATCHNOTES = [
 
+{ v:"4.1.0", date:"2026-12-02", title:"CCST, fully standalone", tag:"content", items:[
+  "Every CCST Networking level now teaches on its own with an interactive lesson: tabs to explore, step-by-step walkthroughs, side-by-side comparisons, guided practice and a quick drill, then the level quiz. 26 lessons, 182 practice questions, all set at one made-up coffee company so the examples stay concrete.",
+  "No account or course needed. The Learn step now links only to free, no-sign-up reading: Cisco's public CCST exam topics and a free reference page for each level. If you're also taking Cisco's NetAcad course, each level still pairs with it.",
+  "CCST levels and parts have our own names now (Part 1 · Network basics, Part 3 · IP addressing and so on) instead of course module numbers.",
+  "Long IPv6 addresses wrap on phones instead of pushing the page sideways.",
+  "Like the rest of CCST, the lessons are written in our own words from Cisco's public exam topics and haven't been reviewed by a human expert yet. Spot a mistake? Report it from any question."
+]},
+
 { v:"4.0.0", date:"2026-11-28", title:"Mock exam mega update", tag:"feature", items:[
   "Mock exams are open from day one. You no longer have to finish every level first. Mocks still never unlock levels; only the level quiz does.",
   "If you haven't finished the levels yet, the mock screen tells you how many you've done, so you know to expect some unstudied topics.",

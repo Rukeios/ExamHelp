@@ -147,7 +147,7 @@ Object.entries(window.LESSON_PILOTS||{}).forEach(([k,L])=>{
 // ---- course links (v2.3.0) ----
 Object.entries(window.COURSE_LINKS||{}).forEach(([d,links])=>{
   if(!days.has(+d)) fail.push(`course links: level ${d} not in DAYS`);
-  links.forEach(l=>{ if(!l.title||!/^https:\/\/(learn\.microsoft\.com|www\.professormesser\.com\/security-plus\/sy0-701|www\.comptia\.org|partners\.comptia\.org|www\.netacad\.com|learningcontent\.cisco\.com)\//.test(l.url||"")) fail.push(`course links: level ${d} has a bad link (${l.url})`); });
+  links.forEach(l=>{ if(!l.title||!/^https:\/\/(learn\.microsoft\.com|www\.professormesser\.com\/security-plus\/sy0-701|www\.comptia\.org|partners\.comptia\.org|en\.wikipedia\.org|learningcontent\.cisco\.com)\//.test(l.url||"")) fail.push(`course links: level ${d} has a bad link (${l.url})`); });
 });
 if(window.COURSE_LINKS&&!DATE.test(window.COURSE_LINKS_CHECKED||"")) fail.push("course links: no checked date");
 if(window.COURSE_LINKS&&!DATE.test(window.COURSE_LINKS_SEC_CHECKED||"")) fail.push("course links: no Security+ checked date");
