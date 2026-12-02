@@ -698,6 +698,25 @@ header nav.tabs{grid-area:nav}
 .lvl-extras .lx-row .btn small{font-weight:500;color:var(--muted);text-transform:none;letter-spacing:0}
 .lvl-extras>.meta{margin:8px 14px 12px}
 .lib-foot{margin:4px 0 0}
+/* 4.2: in-depth stats */
+.deep-pick button{min-height:40px}
+.mbar{display:flex;height:22px;border-radius:999px;overflow:hidden;background:var(--line);margin:0 0 10px}
+.mbar i{display:block;height:100%}
+.mb-solid{background:var(--ok)}.mb-learning{background:color-mix(in srgb,var(--ok) 45%,var(--surface))}.mb-shaky{background:var(--bad)}.mb-new{background:var(--line)}
+.mlegend{list-style:none;padding:0;margin:0 0 6px;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:calc(13px*var(--ts,1))}
+.mlegend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.heat{display:grid;grid-template-columns:repeat(auto-fill,minmax(54px,1fr));gap:6px;margin:0 0 10px}
+.heat-cell{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:52px;border-radius:8px;border:1px solid var(--line);cursor:pointer;font:inherit;padding:4px}
+.heat-cell .hn{font-weight:700}.heat-cell .hp{font-size:calc(12px*var(--ts,1))}
+.h-good{background:var(--ok);color:#fff}.h-mid{background:color-mix(in srgb,var(--gold) 55%,var(--surface))}.h-low{background:var(--bad);color:#fff}.h-none{background:var(--surface);color:var(--muted)}
+.mlegend i.h-none{border:1px solid var(--line)}
+.daybars{display:flex;align-items:flex-end;gap:3px;height:120px;padding:4px 0;border-bottom:1px solid var(--line);margin:0 0 4px}
+.daybars .db{flex:1 1 0;min-width:0;border-radius:3px 3px 0 0;background:var(--line)}
+.daybars .db.h-good{background:var(--ok)}.daybars .db.h-mid{background:color-mix(in srgb,var(--gold) 55%,var(--surface))}.daybars .db.h-low{background:var(--bad)}
+.deep-table td,.deep-table th{white-space:nowrap}
+.deep-table tr.weakrow td{background:color-mix(in srgb,var(--bad) 7%,transparent)}
+.deep-cols{gap:24px}
+@media(max-width:600px){.deep-table thead{display:none}.deep-table tr{display:grid;padding:8px 0;border-bottom:1px solid var(--line)}.deep-table td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;white-space:normal;text-align:right}.deep-table td::before{content:attr(data-l);color:var(--muted);text-align:left}}
 .pilot-panel p,.pilot-panel li,.pp-s,.pp-fb,.drill-q,.drill-fb p,.pilot-lead{overflow-wrap:anywhere}
 .install-card{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;border:1px solid var(--line);border-radius:var(--r-md,10px);background:var(--surface);padding:12px 14px}
 .install-card p{font-size:calc(14px*var(--ts,1))}
@@ -1660,65 +1679,65 @@ nav.tabs .tab-ic svg{width:22px;height:22px}
   </footer>
 </div>
 
-<script src="data.js?v=4.1.0"></script>
-<script src="data-extra.js?v=4.1.0"></script>
-<script src="data-pack2.js?v=4.1.0"></script>
-<script src="data-pack3.js?v=4.1.0"></script>
-<script src="data-pack4-sc.js?v=4.1.0"></script>
-<script src="data-pack5-net.js?v=4.1.0"></script>
-<script src="data-acronyms.js?v=4.1.0"></script>
-<script src="data-patchnotes.js?v=4.1.0"></script>
-<script src="data-bosses.js?v=4.1.0"></script>
+<script src="data.js?v=4.2.0"></script>
+<script src="data-extra.js?v=4.2.0"></script>
+<script src="data-pack2.js?v=4.2.0"></script>
+<script src="data-pack3.js?v=4.2.0"></script>
+<script src="data-pack4-sc.js?v=4.2.0"></script>
+<script src="data-pack5-net.js?v=4.2.0"></script>
+<script src="data-acronyms.js?v=4.2.0"></script>
+<script src="data-patchnotes.js?v=4.2.0"></script>
+<script src="data-bosses.js?v=4.2.0"></script>
 <!-- corrections overlays: load after every bank -->
-<script src="data-daymissions.js?v=4.1.0"></script>
-<script src="data-campaign-flags.js?v=4.1.0"></script>
-<script src="data-campaign-endings.js?v=4.1.0"></script>
-<script src="data-fixes-01.js?v=4.1.0"></script>
-<script src="data-fixes-02.js?v=4.1.0"></script>
-<script src="data-fixes-03.js?v=4.1.0"></script>
-<script src="data-fixes-04.js?v=4.1.0"></script>
-<script src="data-lessons.js?v=4.1.0"></script>
-<script src="data-lessons-2.js?v=4.1.0"></script>
-<script src="data-lessons-3.js?v=4.1.0"></script>
-<script src="data-lessons-beta-7.js?v=4.1.0"></script>
-<script src="data-lessons-sec-1.js?v=4.1.0"></script>
-<script src="data-lessons-sec-2.js?v=4.1.0"></script>
-<script src="data-lessons-sec-3.js?v=4.1.0"></script>
-<script src="data-lessons-sec-4.js?v=4.1.0"></script>
-<script src="data-lessons-beta-sec-net.js?v=4.1.0"></script>
-<script src="data-lessons-ccst-1.js?v=4.1.0"></script>
-<script src="data-lessons-ccst-2.js?v=4.1.0"></script>
-<script src="data-cn-sc.js?v=4.1.0"></script>
-<script src="data-cn-compare.js?v=4.1.0"></script>
-<script src="data-cn-sc-scenarios.js?v=4.1.0"></script>
-<script src="data-cn-sc-checks.js?v=4.1.0"></script>
-<script src="data-cn-sc-checks-2.js?v=4.1.0"></script>
-<script src="data-cn-sec-1.js?v=4.1.0"></script>
-<script src="data-cn-sec-1-cmp.js?v=4.1.0"></script>
-<script src="data-cn-sec-1-scen.js?v=4.1.0"></script>
-<script src="data-cn-sec-2.js?v=4.1.0"></script>
-<script src="data-cn-sec-2-cmp.js?v=4.1.0"></script>
-<script src="data-cn-sec-2-scen.js?v=4.1.0"></script>
-<script src="data-cn-sec-3.js?v=4.1.0"></script>
-<script src="data-cn-sec-3-cmp.js?v=4.1.0"></script>
-<script src="data-cn-sec-3-scen.js?v=4.1.0"></script>
-<script src="data-cn-sec-4.js?v=4.1.0"></script>
-<script src="data-cn-sec-4-cmp.js?v=4.1.0"></script>
-<script src="data-cn-sec-4-scen.js?v=4.1.0"></script>
-<script src="data-xf-sc.js?v=4.1.0"></script>
-<script src="data-xf-sec-1.js?v=4.1.0"></script>
-<script src="data-xf-sec-2.js?v=4.1.0"></script>
-<script src="data-xf-sec-3.js?v=4.1.0"></script>
-<script src="data-xf-sec-4.js?v=4.1.0"></script>
-<script src="data-ccst-1.js?v=4.1.0"></script>
-<script src="data-ccst-2.js?v=4.1.0"></script>
-<script src="data-links.js?v=4.1.0"></script>
-<script src="data-cn-ccst-1.js?v=4.1.0"></script>
-<script src="data-cn-ccst-2.js?v=4.1.0"></script>
-<script src="data-portlab.js?v=4.1.0"></script>
-<script src="data-pbq-sec.js?v=4.1.0"></script>
-<script src="data-sims.js?v=4.1.0"></script>
-<script src="examhelp-effects.js?v=4.1.0"></script>
+<script src="data-daymissions.js?v=4.2.0"></script>
+<script src="data-campaign-flags.js?v=4.2.0"></script>
+<script src="data-campaign-endings.js?v=4.2.0"></script>
+<script src="data-fixes-01.js?v=4.2.0"></script>
+<script src="data-fixes-02.js?v=4.2.0"></script>
+<script src="data-fixes-03.js?v=4.2.0"></script>
+<script src="data-fixes-04.js?v=4.2.0"></script>
+<script src="data-lessons.js?v=4.2.0"></script>
+<script src="data-lessons-2.js?v=4.2.0"></script>
+<script src="data-lessons-3.js?v=4.2.0"></script>
+<script src="data-lessons-beta-7.js?v=4.2.0"></script>
+<script src="data-lessons-sec-1.js?v=4.2.0"></script>
+<script src="data-lessons-sec-2.js?v=4.2.0"></script>
+<script src="data-lessons-sec-3.js?v=4.2.0"></script>
+<script src="data-lessons-sec-4.js?v=4.2.0"></script>
+<script src="data-lessons-beta-sec-net.js?v=4.2.0"></script>
+<script src="data-lessons-ccst-1.js?v=4.2.0"></script>
+<script src="data-lessons-ccst-2.js?v=4.2.0"></script>
+<script src="data-cn-sc.js?v=4.2.0"></script>
+<script src="data-cn-compare.js?v=4.2.0"></script>
+<script src="data-cn-sc-scenarios.js?v=4.2.0"></script>
+<script src="data-cn-sc-checks.js?v=4.2.0"></script>
+<script src="data-cn-sc-checks-2.js?v=4.2.0"></script>
+<script src="data-cn-sec-1.js?v=4.2.0"></script>
+<script src="data-cn-sec-1-cmp.js?v=4.2.0"></script>
+<script src="data-cn-sec-1-scen.js?v=4.2.0"></script>
+<script src="data-cn-sec-2.js?v=4.2.0"></script>
+<script src="data-cn-sec-2-cmp.js?v=4.2.0"></script>
+<script src="data-cn-sec-2-scen.js?v=4.2.0"></script>
+<script src="data-cn-sec-3.js?v=4.2.0"></script>
+<script src="data-cn-sec-3-cmp.js?v=4.2.0"></script>
+<script src="data-cn-sec-3-scen.js?v=4.2.0"></script>
+<script src="data-cn-sec-4.js?v=4.2.0"></script>
+<script src="data-cn-sec-4-cmp.js?v=4.2.0"></script>
+<script src="data-cn-sec-4-scen.js?v=4.2.0"></script>
+<script src="data-xf-sc.js?v=4.2.0"></script>
+<script src="data-xf-sec-1.js?v=4.2.0"></script>
+<script src="data-xf-sec-2.js?v=4.2.0"></script>
+<script src="data-xf-sec-3.js?v=4.2.0"></script>
+<script src="data-xf-sec-4.js?v=4.2.0"></script>
+<script src="data-ccst-1.js?v=4.2.0"></script>
+<script src="data-ccst-2.js?v=4.2.0"></script>
+<script src="data-links.js?v=4.2.0"></script>
+<script src="data-cn-ccst-1.js?v=4.2.0"></script>
+<script src="data-cn-ccst-2.js?v=4.2.0"></script>
+<script src="data-portlab.js?v=4.2.0"></script>
+<script src="data-pbq-sec.js?v=4.2.0"></script>
+<script src="data-sims.js?v=4.2.0"></script>
+<script src="examhelp-effects.js?v=4.2.0"></script>
 <script>
 (function(){
 const DAYS = window.DAYS;
@@ -2813,6 +2832,7 @@ const SKIN_OF={sc:"arcade",sec:"field",ccst:"signal"};
 // The exam on screen picks the look: a level shows its own exam's look, everything else follows the Library pick.
 function skinTrack(){
   if(ui.tab==="plan"&&!ui.lib.on){ const d=BYDAY[ui.sel!=null?ui.sel:unlockedDay()]; if(d&&SKIN_OF[d.track]) return d.track; }
+  if(ui.tab==="stats"&&typeof statsExamDefault==="function"&&SKIN_OF[statsExamDefault()]) return statsExamDefault();   // 4.2: Progress wears the look of the exam it shows
   return SKIN_OF[ui.lib.exam]?ui.lib.exam:"sec";
 }
 function applySkin(){
@@ -5324,7 +5344,7 @@ function statsSnapshot(){
   const days=[...new Set(A.map(a=>midnight(new Date(a.ts)).getTime()))].sort((a,b)=>b-a);
   let streak=0; {let c=midnight(new Date()).getTime(); if(days[0]!==c) c-=864e5; for(const d of days){ if(d===c){streak++;c-=864e5;} else if(d<c) break; }}
   const domains={};
-  ["sc","sec"].forEach(t=>{
+  TRACKS.forEach(t=>{
     domains[t]={};
     DOMS[t].forEach(dm=>{
       const xs=items.filter(x=>x.q.track===t&&x.q.dom===dm);
@@ -5588,6 +5608,132 @@ function standingLine(){
   const [title]=rank(), next=RANKS.find(([,xp])=>xp>state.xp), N=programDays().length, doneN=programDays().filter(d=>state.done[d.d]).length;
   return h("div",{class:"standing"},h("span",{},h("b",{},doneN+" of "+N)," levels done"),h("span",{},h("b",{},title)," · "+state.xp+" XP"+(next?" ("+(next[1]-state.xp)+" to "+next[0]+")":"")),h("span",{class:"muted"},runLabel()));
 }
+// ---------- 4.2: in-depth stats, per exam ----------
+// Everything here is computed from saved attempts (attempts[].items = [key, score 0..1, ms]). Nothing new is stored
+// except ui.statsExam (which exam the page shows). Bank questions only: custom questions and PBQs aren't counted.
+function statsExamDefault(){ const t=TRACKS.filter(inProgram); return t.includes(ui.statsExam)?ui.statsExam:(t[t.length-1]||"sec"); }
+function deepItems(ex){
+  return attempts.slice().sort((a,b)=>a.ts-b.ts).flatMap(a=>(a.items||[]).map(([k,ok,ms])=>({k,ok,ms:ms|0,ts:a.ts,mode:a.mode,q:Q[k]})))
+    .filter(x=>x.q&&x.q.track===ex&&coreQ(x.q));
+}
+const accOf=xs=>xs.length?pct(xs.reduce((s,x)=>s+x.ok,0),xs.length):null;
+function masteryOf(ex,items){
+  // Per question: new (never answered), shaky (last answer wrong), learning (right last time),
+  // solid (right at least twice in a row, the latest a day or more after the one before).
+  const by={}; items.forEach(x=>(by[x.k]=by[x.k]||[]).push(x));
+  const pool=Object.values(Q).filter(q=>coreQ(q)&&q.track===ex);
+  const out={new:0,shaky:0,learning:0,solid:0,total:pool.length,keys:{shaky:[],learning:[]}};
+  pool.forEach(q=>{ const h=by[q.k]; if(!h){ out.new++; return; }
+    const last=h[h.length-1]; if(last.ok<1){ out.shaky++; out.keys.shaky.push(q.k); return; }
+    const prev=h[h.length-2];
+    if(prev&&prev.ok>=1&&last.ts-prev.ts>=864e5) out.solid++; else { out.learning++; out.keys.learning.push(q.k); } });
+  return out;
+}
+function deepTrend(xs,now){
+  const wk=7*864e5, cur=xs.filter(x=>now-x.ts<wk), prev=xs.filter(x=>now-x.ts>=wk&&now-x.ts<2*wk);
+  const a=accOf(cur), b=accOf(prev);
+  return a==null||b==null||prev.length<5||cur.length<5?null:a-b;
+}
+function deltaChip(d){ if(d==null) return null; return h("span",{class:"chip "+(d>=0?"good":"weak"),title:"This week vs last week"},(d>0?"+":"")+d+" pts"); }
+function renderDeepStats(){
+  const ex=statsExamDefault(), items=deepItems(ex), now=Date.now();
+  const pick=h("div",{class:"seg deep-pick",role:"group","aria-label":"Exam to show"},TRACKS.filter(t=>DAYS.some(d=>d.track===t)).map(t=>
+    h("button",{"aria-pressed":String(t===ex),onclick:()=>{ ui.statsExam=t; saveUI(); render(); }},TRACK[t])));
+  const head=h("div",{class:"row",style:"justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"},h("h2",{style:"margin:0"},"Deep dive"),pick);
+  if(!items.length) return h("section",{class:"panel deep"},head,h("p",{class:"muted",style:"margin:10px 0 0"},"No "+TRACK[ex]+" answers yet. Take a level quiz or a quick quiz and this fills in."));
+  const m=masteryOf(ex,items), ev=evidenceFor(q=>q.track===ex), mk=mockEvidence(ex);
+  const tile=(label,val,sub,extra)=>h("div",{class:"tile"},h("span",{class:"eyebrow"},label),h("b",{class:"tabnum"},val,extra?[" ",extra]:null),sub?h("span",{class:"muted",style:"font-size:calc(13px*var(--ts,1))"},sub):null);
+  const last7=items.filter(x=>now-x.ts<7*864e5);
+  const totalMs=items.reduce((s,x)=>s+x.ms,0);
+  const tiles=h("div",{class:"tiles"},
+    tile("Accuracy, all time",accOf(items)+"%",items.length+" answers"),
+    tile("This week",last7.length?accOf(last7)+"%":"–",last7.length+" answers in 7 days",deltaChip(deepTrend(items,now))),
+    tile("Mastered",pct(m.solid,m.total)+"%",m.solid+" of "+m.total+" questions solid"),
+    tile("Delayed recall",evText(ev.delayed),evSub(ev.delayed,"right a day or more later")),
+    tile("Mock exam",mk?mk.last+"%":"None yet",mk?"best "+mk.best+"% across "+mk.n:"take one from the Library"),
+    tile("Time studying",Math.round(totalMs/60000)+" min","answering "+TRACK[ex]+" questions"));
+
+  // mastery bar
+  const seg=(n,cls,label)=>n?h("i",{class:"mb-"+cls,style:"width:"+(100*n/m.total)+"%",title:label+": "+n}):null;
+  const mastery=h("section",{class:"panel"},h("h3",{style:"margin:0 0 4px"},"Question mastery"),
+    h("p",{class:"muted",style:"margin:0 0 10px;font-size:calc(13px*var(--ts,1))"},"Every "+TRACK[ex]+" bank question, by how well you know it right now."),
+    h("div",{class:"mbar",role:"img","aria-label":m.solid+" solid, "+m.learning+" learning, "+m.shaky+" shaky, "+m.new+" not seen"},seg(m.solid,"solid","Solid"),seg(m.learning,"learning","Learning"),seg(m.shaky,"shaky","Shaky"),seg(m.new,"new","Not seen")),
+    h("ul",{class:"mlegend"},
+      [["solid","Solid",m.solid,"right twice in a row, a day apart"],["learning","Learning",m.learning,"right last time"],["shaky","Shaky",m.shaky,"wrong last time"],["new","Not seen",m.new,"never answered"]]
+      .map(([c,n,v,s])=>h("li",{},h("i",{class:"mb-"+c}),h("b",{},n+" "),h("span",{class:"tabnum"},String(v)),h("span",{class:"muted"}," · "+s)))),
+    h("div",{class:"actions"},
+      m.shaky?h("button",{class:"btn primary",onclick:()=>startQuiz({id:"deep-shaky-"+ex,label:TRACK[ex]+" shaky questions",keys:m.keys.shaky},"think",Math.min(20,m.shaky))},"Drill my "+Math.min(20,m.shaky)+" shaky"):null,
+      m.learning?h("button",{class:"btn",onclick:()=>startQuiz({id:"deep-learning-"+ex,label:TRACK[ex]+" learning questions",keys:m.keys.learning},"think",Math.min(20,m.learning))},"Lock in "+Math.min(20,m.learning)+" learning"):null));
+
+  // domains
+  const doms=DOMS[ex].map(dm=>{ const xs=items.filter(x=>x.q.dom===dm), pool=Object.values(Q).filter(q=>coreQ(q)&&q.track===ex&&q.dom===dm);
+    const seen=new Set(xs.map(x=>x.k)).size; return {dm,xs,acc:accOf(xs),seen,total:pool.length,d:deepTrend(xs,now),keys:pool.map(q=>q.k)}; });
+  const weakest=doms.filter(d=>d.acc!=null&&d.xs.length>=5).sort((a,b)=>a.acc-b.acc)[0];
+  const domTable=h("section",{class:"panel"},h("h3",{style:"margin:0 0 10px"},"By exam domain"),
+    h("div",{class:"tablebox"},h("table",{class:"deep-table stack"},
+      h("thead",{},h("tr",{},h("th",{},"Domain"),h("th",{class:"num"},"Accuracy"),h("th",{class:"num"},"Answers"),h("th",{class:"num"},"Coverage"),h("th",{class:"num"},"Week trend"),h("th",{},""))),
+      h("tbody",{},doms.map(d=>h("tr",{class:weakest&&d===weakest?"weakrow":null},
+        h("td",{"data-l":"Domain"},d.dm,weakest&&d===weakest?h("span",{class:"chip weak",style:"margin-left:6px"},"weakest"):null),
+        h("td",{class:"num","data-l":"Accuracy"},d.acc!=null?h("span",{class:"chip "+(d.acc>=80?"good":"weak")},d.acc+"%"):"–"),
+        h("td",{class:"num","data-l":"Answers"},String(d.xs.length)),
+        h("td",{class:"num","data-l":"Coverage"},d.total?pct(d.seen,d.total)+"% ("+d.seen+"/"+d.total+")":"–"),
+        h("td",{class:"num","data-l":"Week trend"},deltaChip(d.d)||"–"),
+        h("td",{"data-l":""},d.keys.length?h("button",{class:"btn small",onclick:()=>startQuiz({id:"deep-dom-"+ex+"-"+d.dm,label:TRACK[ex]+": "+d.dm,keys:d.keys},"think",Math.min(15,d.keys.length))},"Drill"):null)))))),
+    weakest?h("p",{class:"muted",style:"margin:10px 0 0;font-size:calc(13px*var(--ts,1))"},"Biggest win available: "+weakest.dm+" at "+weakest.acc+"%. A 15-question drill there moves your overall score the most."):null);
+
+  // level heatmap
+  const lvls=DAYS.filter(d=>d.track===ex&&d.q);
+  const heat=h("section",{class:"panel"},h("h3",{style:"margin:0 0 4px"},"Level heatmap"),
+    h("p",{class:"muted",style:"margin:0 0 10px;font-size:calc(13px*var(--ts,1))"},"Accuracy on each level's questions. Tap a level to quiz just that level."),
+    h("div",{class:"heat"},lvls.map(d=>{ const xs=items.filter(x=>x.q.d===d.d), a=accOf(xs), cls=a==null?"none":a>=80?"good":a>=60?"mid":"low";
+      const keys=Object.values(Q).filter(q=>coreQ(q)&&q.d===d.d).map(q=>q.k);
+      return h("button",{class:"heat-cell h-"+cls,title:"Level "+displayDay(d.d)+": "+shortTitle(d.title)+(a!=null?" · "+a+"% of "+xs.length:" · not practiced"),
+        "aria-label":"Level "+displayDay(d.d)+", "+(a!=null?a+" percent":"not practiced"),onclick:()=>startQuiz({id:"deep-lvl-"+d.d,label:"Level "+displayDay(d.d),keys},"think",Math.min(10,keys.length))},
+        h("span",{class:"hn"},String(displayDay(d.d))),h("span",{class:"hp"},a!=null?a+"%":"·")); })),
+    h("ul",{class:"mlegend"},[["good","80% or more"],["mid","60–79%"],["low","Under 60%"],["none","Not practiced"]].map(([c,t])=>h("li",{},h("i",{class:"h-"+c}),t))));
+
+  // activity: last 28 days, questions per day, colored by accuracy
+  const day0=midnight(new Date()).getTime(), daysN=28;
+  const perDay=Array.from({length:daysN},(_,i)=>{ const st=day0-(daysN-1-i)*864e5, xs=items.filter(x=>x.ts>=st&&x.ts<st+864e5); return {st,n:xs.length,a:accOf(xs)}; });
+  const maxN=Math.max(1,...perDay.map(d=>d.n)), active=perDay.filter(d=>d.n).length;
+  const activity=h("section",{class:"panel"},h("h3",{style:"margin:0 0 4px"},"Last 4 weeks"),
+    h("p",{class:"muted",style:"margin:0 0 10px;font-size:calc(13px*var(--ts,1))"},"Bar height is how many questions you answered that day; color is how many you got right. Studied "+active+" of 28 days."),
+    h("div",{class:"daybars",role:"img","aria-label":"Questions per day for the last 28 days"},perDay.map(d=>h("span",{class:"db "+(d.a==null?"":d.a>=80?"h-good":d.a>=60?"h-mid":"h-low"),style:"height:"+(d.n?Math.max(6,100*d.n/maxN):3)+"%",
+      title:new Date(d.st).toLocaleDateString(undefined,{month:"short",day:"numeric"})+": "+(d.n?d.n+" answers, "+d.a+"% right":"no study")}))),
+    h("div",{class:"row",style:"justify-content:space-between"},h("span",{class:"muted tabnum",style:"font-size:calc(12px*var(--ts,1))"},new Date(perDay[0].st).toLocaleDateString(undefined,{month:"short",day:"numeric"})),h("span",{class:"muted",style:"font-size:calc(12px*var(--ts,1))"},"Today")));
+
+  // speed and time of day
+  const bucket=(label,f)=>{ const xs=items.filter(f); return {label,n:xs.length,a:accOf(xs)}; };
+  const speed=[bucket("Under 8 s",x=>x.ms>0&&x.ms<8000),bucket("8 to 20 s",x=>x.ms>=8000&&x.ms<20000),bucket("Over 20 s",x=>x.ms>=20000)];
+  const hr=x=>new Date(x.ts).getHours();
+  const tod=[bucket("Morning (5–12)",x=>hr(x)>=5&&hr(x)<12),bucket("Afternoon (12–5)",x=>hr(x)>=12&&hr(x)<17),bucket("Evening (5–10)",x=>hr(x)>=17&&hr(x)<22),bucket("Late night (10–5)",x=>hr(x)>=22||hr(x)<5)];
+  const barRows=rows=>h("div",{class:"bars"},rows.map(r=>h("div",{class:"bar"},h("span",{},r.label),h("span",{class:"track"},r.a!=null?h("i",{style:"width:"+r.a+"%;background:var(--"+ex+")"}):null),
+    h("span",{class:"tabnum",style:"text-align:right"},r.a!=null?r.a+"% · "+r.n:"–"))));
+  const fast=speed[0], slow=speed[2].n>=5?speed[2]:speed[1];
+  const speedNote=fast.n>=5&&slow.n>=5&&slow.a-fast.a>=10?"You score "+(slow.a-fast.a)+" points higher when you take your time. Slow down on the real exam.":fast.n>=5&&slow.n>=5?"Speed isn't costing you points. Good.":"Answer a few more to see how speed affects your score.";
+  const avgMs=items.filter(x=>x.ms>0).reduce((s,x,_,a)=>s+x.ms/a.length,0);
+  const best=tod.filter(t=>t.n>=10).sort((a,b)=>b.a-a.a)[0], worst=tod.filter(t=>t.n>=10).sort((a,b)=>a.a-b.a)[0];
+  const todNote=best&&worst&&best!==worst&&best.a-worst.a>=8?"Your best time is "+best.label.replace(/ \(.*/,"").toLowerCase()+" ("+best.a+"%); "+worst.label.replace(/ \(.*/,"").toLowerCase()+" is your weakest ("+worst.a+"%).":"Not enough of a gap between times of day to call a pattern yet.";
+  const habits=h("section",{class:"panel"},h("div",{class:"cols deep-cols"},
+    h("div",{},h("h3",{style:"margin:0 0 4px"},"Speed vs accuracy"),h("p",{class:"muted",style:"margin:0 0 10px;font-size:calc(13px*var(--ts,1))"},"Average "+secs(avgMs)+" per question. The real exam gives you about a minute."),barRows(speed),h("p",{style:"margin:10px 0 0"},speedNote)),
+    h("div",{},h("h3",{style:"margin:0 0 4px"},"Time of day"),h("p",{class:"muted",style:"margin:0 0 10px;font-size:calc(13px*var(--ts,1))"},"Accuracy by when you studied, with answer counts."),barRows(tod),h("p",{style:"margin:10px 0 0"},todNote))));
+
+  // mock history for this exam
+  const mocks=attempts.filter(a=>a.mode==="mock"&&a.track===ex).sort((a,b)=>b.ts-a.ts);
+  const mockBox=h("section",{class:"panel"},h("h3",{style:"margin:0 0 10px"},"Mock exams"),
+    mocks.length?h("div",{class:"tablebox"},h("table",{class:"deep-table stack"},
+      h("thead",{},h("tr",{},h("th",{},"When"),h("th",{class:"num"},"Score"),h("th",{class:"num"},"Time"),DOMS[ex].map(dm=>h("th",{class:"num",title:dm},dm.split(" ").slice(0,2).join(" "))))),
+      h("tbody",{},mocks.slice(0,10).map(a=>h("tr",{},h("td",{"data-l":"When"},fmtDT(a.ts)),
+        h("td",{class:"num","data-l":"Score"},h("span",{class:"chip "+(a.pct>=80?"good":"weak")},a.pct+"%")),
+        h("td",{class:"num","data-l":"Time"},Math.round(a.ms/60000)+" min"),
+        DOMS[ex].map(dm=>{ const d=a.perDomain&&a.perDomain[dm]; return h("td",{class:"num","data-l":dm},d?d.pct+"%":"–"); })))))):
+      h("p",{class:"muted",style:"margin:0"},"No "+TRACK[ex]+" mocks yet. When you take one, every result and its domain breakdown lands here."));
+
+  return h("div",{class:"deep",style:"display:flex;flex-direction:column;gap:16px"},
+    h("section",{class:"panel"},head,h("div",{style:"margin-top:12px"},tiles),
+      h("p",{class:"muted",style:"margin:10px 0 0;font-size:calc(13px*var(--ts,1));max-width:72ch"},"These describe your practice, not a prediction of your exam score. Bank questions only.")),
+    domTable,heat,mastery,activity,habits,mockBox);
+}
 function renderStats(){
   const A=attempts.slice().sort((a,b)=>a.ts-b.ts);
   if(!A.length) return h("div",{style:"display:flex;flex-direction:column;gap:16px"},
@@ -5609,7 +5755,7 @@ function renderStats(){
         tile("Mock exam",m?m.last+"%":"None yet",m?"best "+m.best+"% across "+m.n+" mock"+(m.n===1?"":"s"):"full timed practice exam")));
   };
   const tiles=h("div",{style:"display:flex;flex-direction:column;gap:16px"},
-    ["sc","sec"].filter(inProgram).map(evidenceRow),
+    TRACKS.filter(t=>inProgram(t)&&DAYS.some(d=>d.track===t)).map(evidenceRow),
     h("div",{class:"tiles"},
       tile("Tests taken",A.length,items.length+" questions answered"),
       tile("Study streak",streak+(streak===1?" day":" days"),"days in a row with a quiz"),
@@ -5678,6 +5824,8 @@ function renderStats(){
 
   return h("div",{style:"display:flex;flex-direction:column;gap:16px"},
     standingLine(),
+    renderDeepStats(),
+    h("h2",{style:"margin:8px 0 0"},"All exams"),
     tiles,
     renderTitlesPanel(),
     h("section",{class:"panel"},h("div",{class:"row",style:"justify-content:space-between;margin-bottom:10px"},h("h3",{},"Score trend · last "+last.length+" tests"),chartLegend),h("div",{class:"chartbox"},svg)),
