@@ -46,32 +46,32 @@ Totals: **207** concepts with Pocket Notes, **415** recall cards, **35** compari
 
 | Level | Lesson | Notes | Recall cards | Comparisons | Scenarios (identify / next / constraints) | Review |
 |---|---|---|---|---|---|---|
-| 34 | Communication in a connected world: network types, bits, bandwidth and throughput | 2 | 4 | — | — | partial |
-| 35 | Network components, types and connections: clients, servers and how you reach the internet | 2 | 4 | — | — | partial |
-| 36 | Wireless and mobile networks: cellular, Wi-Fi, Bluetooth, NFC and GPS | 2 | 4 | — | — | partial |
-| 37 | Build a home network: the home router, Wi-Fi bands and first-time setup | 2 | 4 | — | — | partial |
-| 38 | Communication principles: protocols, standards and the OSI and TCP/IP models | 2 | 4 | — | — | partial |
-| 39 | Network media: twisted pair, coaxial and fiber-optic cable | 2 | 4 | — | — | partial |
-| 40 | The access layer: Ethernet frames, MAC addresses, hubs and switches | 2 | 4 | — | — | partial |
-| 41 | The Internet Protocol: IPv4 addresses, the network part, the host part and the subnet mask | 2 | 4 | — | — | partial |
-| 42 | IPv4 and network segmentation: unicast, broadcast, multicast, private and public addresses | 2 | 4 | — | — | partial |
-| 43 | IPv6 addressing: why it exists, the format and the two shortening rules | 2 | 4 | — | — | partial |
-| 44 | Dynamic addressing with DHCP: static vs dynamic, and the four-step handshake | 2 | 4 | — | — | partial |
-| 45 | Gateways to other networks: the default gateway and NAT | 2 | 4 | — | — | partial |
-| 46 | The ARP process: matching IP addresses to MAC addresses | 2 | 4 | — | — | partial |
-| 47 | Routing between networks: what routers do and how they choose a path | 2 | 4 | — | — | partial |
-| 48 | TCP and UDP: reliable delivery, fast delivery and port numbers | 2 | 4 | — | — | partial |
-| 49 | Application layer services: web, email, file transfer, remote access and time | 2 | 4 | — | — | partial |
-| 50 | Network testing utilities: ipconfig, ping, tracert and nslookup | 2 | 4 | — | — | partial |
-| 51 | Network design: network sizes, topologies and the three-layer model | 2 | 4 | — | — | partial |
-| 52 | Cloud and virtualization: hypervisors, IaaS, PaaS, SaaS and deployment models | 2 | 4 | — | — | partial |
-| 53 | Number systems: binary, decimal and hexadecimal | 2 | 4 | — | — | partial |
-| 54 | Ethernet switching: duplex, auto-MDIX, VLANs and trunks | 2 | 4 | — | — | partial |
-| 55 | The network layer: what IP promises, TTL and how a host picks a path | 2 | 4 | — | — | partial |
-| 56 | IPv4 address structure: network and broadcast addresses, host counts and classes | 2 | 4 | — | — | partial |
-| 57 | Address resolution: ARP problems and IPv6 Neighbor Discovery | 2 | 4 | — | — | partial |
-| 58 | IP addressing services: how DNS works, record types, DHCP relay and SLAAC | 2 | 4 | — | — | partial |
-| 59 | The transport layer: segments, sockets, the three-way handshake and flow control | 2 | 4 | — | — | partial |
+| 34 | Networks, bits and speed: bandwidth vs throughput | 2 | 4 | — | — | partial |
+| 35 | Who asks and who answers: clients, servers and getting online | 2 | 4 | — | — | partial |
+| 36 | Going wireless: cellular, Wi-Fi, Bluetooth, NFC and GPS | 2 | 4 | — | — | partial |
+| 37 | Setting up a home router and its Wi-Fi | 2 | 4 | — | — | partial |
+| 38 | Rules of the road: protocols, standards, OSI and TCP/IP | 2 | 4 | — | — | partial |
+| 39 | Cables and connectors: copper, coax and fiber | 2 | 4 | — | — | partial |
+| 40 | Inside the switch: frames, MAC addresses and flooding | 2 | 4 | — | — | partial |
+| 41 | Reading an IPv4 address: network part, host part and mask | 2 | 4 | — | — | partial |
+| 42 | Who gets the message: broadcast, private and special addresses | 2 | 4 | — | — | partial |
+| 43 | IPv6: long addresses and how to shorten them | 2 | 4 | — | — | partial |
+| 44 | Automatic addresses: static vs DHCP and the DORA handshake | 2 | 4 | — | — | partial |
+| 45 | The way out: default gateway and NAT | 2 | 4 | — | — | partial |
+| 46 | Matching IP to MAC: how ARP works | 2 | 4 | — | — | partial |
+| 47 | How routers pick a path: routing tables and default routes | 2 | 4 | — | — | partial |
+| 48 | Reliable or fast: TCP, UDP and port numbers | 2 | 4 | — | — | partial |
+| 49 | Everyday services: web, email, file transfer, remote access and time | 2 | 4 | — | — | partial |
+| 50 | Testing tools: ipconfig, ping, tracert and nslookup | 2 | 4 | — | — | partial |
+| 51 | Planning a network: sizes, topologies and layers | 2 | 4 | — | — | partial |
+| 52 | Virtual machines and the cloud: IaaS, PaaS and SaaS | 2 | 4 | — | — | partial |
+| 53 | Counting like a computer: binary and hexadecimal | 2 | 4 | — | — | partial |
+| 54 | Switch features: duplex, VLANs and trunks | 2 | 4 | — | — | partial |
+| 55 | Packets on the move: what IP promises, and TTL | 2 | 4 | — | — | partial |
+| 56 | Carving up IPv4: network, broadcast and host counts | 2 | 4 | — | — | partial |
+| 57 | ARP's weak spots and IPv6 Neighbor Discovery | 2 | 4 | — | — | partial |
+| 58 | Behind the names: DNS lookups, records, DHCP relay and SLAAC | 2 | 4 | — | — | partial |
+| 59 | Inside a TCP conversation: handshake, sockets and flow control | 2 | 4 | — | — | partial |
 
 ## Concepts without a scenario
 

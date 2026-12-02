@@ -3,6 +3,11 @@
 // tag: "feature" | "content" | "fix" | "balance"
 window.PATCHNOTES = [
 
+{ v:"4.1.0", date:"2026-12-02", title:"CCST lessons", tag:"content", items:[
+  "CCST Networking got updated: every level now has an interactive lesson with tabs to explore, step-by-step walkthroughs, side-by-side comparisons, guided practice and a quick drill before the level quiz.",
+  "Long IPv6 addresses wrap on phones instead of pushing the page sideways."
+]},
+
 { v:"4.0.0", date:"2026-11-28", title:"Mock exam mega update", tag:"feature", items:[
   "Mock exams are open from day one. You no longer have to finish every level first. Mocks still never unlock levels; only the level quiz does.",
   "If you haven't finished the levels yet, the mock screen tells you how many you've done, so you know to expect some unstudied topics.",

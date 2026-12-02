@@ -1,6 +1,6 @@
-// CCST Networking Pocket Notes and recall cards, part 2 (levels 48-59, course modules 15 to 26).
+// CCST Networking Pocket Notes and recall cards, part 2 (levels 48-59).
 // Our own words, organized by Cisco's public CCST Networking (100-150) exam topics.
-// Course links for these levels are built in data-cn-ccst-1.js from window.CCST_MODULES.
+// Free course links for these levels are built in data-cn-ccst-1.js.
 (function(){
 const REV="2026-11-13";
 const TOPICS="https://learningcontent.cisco.com/documents/CCST+Networking+Objective+Domain_Cisco_Final_wCiscoLogo.pdf";
