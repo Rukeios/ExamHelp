@@ -3,6 +3,18 @@
 // tag: "feature" | "content" | "fix" | "balance"
 window.PATCHNOTES = [
 
+{ v:"4.2.0", date:"2026-12-02", title:"Deep-dive stats", tag:"feature", items:[
+  "Progress has a new Deep dive for each exam. Pick SC-900, Security+ or CCST at the top and the page takes on that exam's look.",
+  "Headline numbers: all-time accuracy, this week vs last week, how many questions you've mastered, delayed recall, your latest mock and total study time.",
+  "By exam domain: accuracy, answers, how much of the domain you've seen, the weekly trend and a Drill button for each. Your weakest domain is flagged with the drill that helps most.",
+  "Level heatmap: every level as a colored tile. Tap one to quiz just that level.",
+  "Question mastery: every question sorted into solid, learning, shaky or not seen, with one-tap drills for the shaky and learning ones.",
+  "Last 4 weeks: questions per day, colored by how many you got right.",
+  "Speed vs accuracy and time of day: see whether rushing costs you points, and when you study best.",
+  "Mock exams: every mock for that exam with its score, time and domain breakdown.",
+  "CCST now shows up in the readiness tiles too."
+]},
+
 { v:"4.1.0", date:"2026-12-02", title:"CCST lessons", tag:"content", items:[
   "CCST Networking got updated: every level now has an interactive lesson with tabs to explore, step-by-step walkthroughs, side-by-side comparisons, guided practice and a quick drill before the level quiz.",
   "Long IPv6 addresses wrap on phones instead of pushing the page sideways."
