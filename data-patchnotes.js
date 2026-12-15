@@ -3,6 +3,14 @@
 // tag: "feature" | "content" | "fix" | "balance"
 window.PATCHNOTES = [
 
+{ v:"4.3.0", date:"2026-12-11", title:"CCST: troubleshooting and security", tag:"content", items:[
+  "CCST Networking now covers all six exam domains, with 8 new levels (Levels 27-34) and an interactive lesson for each.",
+  "Part 9 · Cisco devices and troubleshooting: IOS modes and show commands, reading ping and tracert output, port lights and interface status, a step-by-step troubleshooting method, and the tell-tale signs of common network problems.",
+  "Part 10 · Security: threats and attacks, defenses (CIA, AAA, MFA, firewalls, IDS/IPS, VPNs), and securing Wi-Fi and devices.",
+  "The CCST mock now draws from all six domains, spread evenly. Cisco doesn't publish domain weights, so the mock no longer claims to follow them.",
+  "New Pocket Notes and recall cards for every new level."
+]},
+
 { v:"4.2.0", date:"2026-12-02", title:"Deep-dive stats", tag:"feature", items:[
   "Progress has a new Deep dive for each exam. Pick SC-900, Security+ or CCST at the top and the page takes on that exam's look.",
   "Headline numbers: all-time accuracy, this week vs last week, how many questions you've mastered, delayed recall, your latest mock and total study time.",
