@@ -1357,6 +1357,7 @@ label.btn:has(input:focus-visible){outline:2px solid var(--accent);outline-offse
 .xf select[disabled]{opacity:1}
 .xf-fix{font-size:calc(14px*var(--ts,1));color:var(--ink2);font-weight:600}
 .xf-opt{cursor:pointer;align-items:center}
+.xf .qtext,.xf-opt>span,.xf-table th span,.xf-sentence,.xf-left{overflow-wrap:anywhere}
 .xf-opt input{width:20px;height:20px;accent-color:var(--accent);flex:0 0 auto;margin:0}
 .xf-opt.picked{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
 .xf-opt.right{border-color:var(--ok);box-shadow:none}
@@ -1679,68 +1680,69 @@ nav.tabs .tab-ic svg{width:22px;height:22px}
   </footer>
 </div>
 
-<script src="data.js?v=4.3.0"></script>
-<script src="data-extra.js?v=4.3.0"></script>
-<script src="data-pack2.js?v=4.3.0"></script>
-<script src="data-pack3.js?v=4.3.0"></script>
-<script src="data-pack4-sc.js?v=4.3.0"></script>
-<script src="data-pack5-net.js?v=4.3.0"></script>
-<script src="data-acronyms.js?v=4.3.0"></script>
-<script src="data-patchnotes.js?v=4.3.0"></script>
-<script src="data-bosses.js?v=4.3.0"></script>
+<script src="data.js?v=4.4.0"></script>
+<script src="data-extra.js?v=4.4.0"></script>
+<script src="data-pack2.js?v=4.4.0"></script>
+<script src="data-pack3.js?v=4.4.0"></script>
+<script src="data-pack4-sc.js?v=4.4.0"></script>
+<script src="data-pack5-net.js?v=4.4.0"></script>
+<script src="data-acronyms.js?v=4.4.0"></script>
+<script src="data-patchnotes.js?v=4.4.0"></script>
+<script src="data-bosses.js?v=4.4.0"></script>
 <!-- corrections overlays: load after every bank -->
-<script src="data-daymissions.js?v=4.3.0"></script>
-<script src="data-campaign-flags.js?v=4.3.0"></script>
-<script src="data-campaign-endings.js?v=4.3.0"></script>
-<script src="data-fixes-01.js?v=4.3.0"></script>
-<script src="data-fixes-02.js?v=4.3.0"></script>
-<script src="data-fixes-03.js?v=4.3.0"></script>
-<script src="data-fixes-04.js?v=4.3.0"></script>
-<script src="data-lessons.js?v=4.3.0"></script>
-<script src="data-lessons-2.js?v=4.3.0"></script>
-<script src="data-lessons-3.js?v=4.3.0"></script>
-<script src="data-lessons-beta-7.js?v=4.3.0"></script>
-<script src="data-lessons-sec-1.js?v=4.3.0"></script>
-<script src="data-lessons-sec-2.js?v=4.3.0"></script>
-<script src="data-lessons-sec-3.js?v=4.3.0"></script>
-<script src="data-lessons-sec-4.js?v=4.3.0"></script>
-<script src="data-lessons-beta-sec-net.js?v=4.3.0"></script>
-<script src="data-lessons-ccst-1.js?v=4.3.0"></script>
-<script src="data-lessons-ccst-2.js?v=4.3.0"></script>
-<script src="data-lessons-ccst-3.js?v=4.3.0"></script>
-<script src="data-cn-sc.js?v=4.3.0"></script>
-<script src="data-cn-compare.js?v=4.3.0"></script>
-<script src="data-cn-sc-scenarios.js?v=4.3.0"></script>
-<script src="data-cn-sc-checks.js?v=4.3.0"></script>
-<script src="data-cn-sc-checks-2.js?v=4.3.0"></script>
-<script src="data-cn-sec-1.js?v=4.3.0"></script>
-<script src="data-cn-sec-1-cmp.js?v=4.3.0"></script>
-<script src="data-cn-sec-1-scen.js?v=4.3.0"></script>
-<script src="data-cn-sec-2.js?v=4.3.0"></script>
-<script src="data-cn-sec-2-cmp.js?v=4.3.0"></script>
-<script src="data-cn-sec-2-scen.js?v=4.3.0"></script>
-<script src="data-cn-sec-3.js?v=4.3.0"></script>
-<script src="data-cn-sec-3-cmp.js?v=4.3.0"></script>
-<script src="data-cn-sec-3-scen.js?v=4.3.0"></script>
-<script src="data-cn-sec-4.js?v=4.3.0"></script>
-<script src="data-cn-sec-4-cmp.js?v=4.3.0"></script>
-<script src="data-cn-sec-4-scen.js?v=4.3.0"></script>
-<script src="data-xf-sc.js?v=4.3.0"></script>
-<script src="data-xf-sec-1.js?v=4.3.0"></script>
-<script src="data-xf-sec-2.js?v=4.3.0"></script>
-<script src="data-xf-sec-3.js?v=4.3.0"></script>
-<script src="data-xf-sec-4.js?v=4.3.0"></script>
-<script src="data-ccst-1.js?v=4.3.0"></script>
-<script src="data-ccst-2.js?v=4.3.0"></script>
-<script src="data-ccst-3.js?v=4.3.0"></script>
-<script src="data-links.js?v=4.3.0"></script>
-<script src="data-cn-ccst-1.js?v=4.3.0"></script>
-<script src="data-cn-ccst-2.js?v=4.3.0"></script>
-<script src="data-cn-ccst-3.js?v=4.3.0"></script>
-<script src="data-portlab.js?v=4.3.0"></script>
-<script src="data-pbq-sec.js?v=4.3.0"></script>
-<script src="data-sims.js?v=4.3.0"></script>
-<script src="examhelp-effects.js?v=4.3.0"></script>
+<script src="data-daymissions.js?v=4.4.0"></script>
+<script src="data-campaign-flags.js?v=4.4.0"></script>
+<script src="data-campaign-endings.js?v=4.4.0"></script>
+<script src="data-fixes-01.js?v=4.4.0"></script>
+<script src="data-fixes-02.js?v=4.4.0"></script>
+<script src="data-fixes-03.js?v=4.4.0"></script>
+<script src="data-fixes-04.js?v=4.4.0"></script>
+<script src="data-lessons.js?v=4.4.0"></script>
+<script src="data-lessons-2.js?v=4.4.0"></script>
+<script src="data-lessons-3.js?v=4.4.0"></script>
+<script src="data-lessons-beta-7.js?v=4.4.0"></script>
+<script src="data-lessons-sec-1.js?v=4.4.0"></script>
+<script src="data-lessons-sec-2.js?v=4.4.0"></script>
+<script src="data-lessons-sec-3.js?v=4.4.0"></script>
+<script src="data-lessons-sec-4.js?v=4.4.0"></script>
+<script src="data-lessons-beta-sec-net.js?v=4.4.0"></script>
+<script src="data-lessons-ccst-1.js?v=4.4.0"></script>
+<script src="data-lessons-ccst-2.js?v=4.4.0"></script>
+<script src="data-lessons-ccst-3.js?v=4.4.0"></script>
+<script src="data-cn-sc.js?v=4.4.0"></script>
+<script src="data-cn-compare.js?v=4.4.0"></script>
+<script src="data-cn-sc-scenarios.js?v=4.4.0"></script>
+<script src="data-cn-sc-checks.js?v=4.4.0"></script>
+<script src="data-cn-sc-checks-2.js?v=4.4.0"></script>
+<script src="data-cn-sec-1.js?v=4.4.0"></script>
+<script src="data-cn-sec-1-cmp.js?v=4.4.0"></script>
+<script src="data-cn-sec-1-scen.js?v=4.4.0"></script>
+<script src="data-cn-sec-2.js?v=4.4.0"></script>
+<script src="data-cn-sec-2-cmp.js?v=4.4.0"></script>
+<script src="data-cn-sec-2-scen.js?v=4.4.0"></script>
+<script src="data-cn-sec-3.js?v=4.4.0"></script>
+<script src="data-cn-sec-3-cmp.js?v=4.4.0"></script>
+<script src="data-cn-sec-3-scen.js?v=4.4.0"></script>
+<script src="data-cn-sec-4.js?v=4.4.0"></script>
+<script src="data-cn-sec-4-cmp.js?v=4.4.0"></script>
+<script src="data-cn-sec-4-scen.js?v=4.4.0"></script>
+<script src="data-xf-sc.js?v=4.4.0"></script>
+<script src="data-xf-ccst.js?v=4.4.0"></script>
+<script src="data-xf-sec-1.js?v=4.4.0"></script>
+<script src="data-xf-sec-2.js?v=4.4.0"></script>
+<script src="data-xf-sec-3.js?v=4.4.0"></script>
+<script src="data-xf-sec-4.js?v=4.4.0"></script>
+<script src="data-ccst-1.js?v=4.4.0"></script>
+<script src="data-ccst-2.js?v=4.4.0"></script>
+<script src="data-ccst-3.js?v=4.4.0"></script>
+<script src="data-links.js?v=4.4.0"></script>
+<script src="data-cn-ccst-1.js?v=4.4.0"></script>
+<script src="data-cn-ccst-2.js?v=4.4.0"></script>
+<script src="data-cn-ccst-3.js?v=4.4.0"></script>
+<script src="data-portlab.js?v=4.4.0"></script>
+<script src="data-pbq-sec.js?v=4.4.0"></script>
+<script src="data-sims.js?v=4.4.0"></script>
+<script src="examhelp-effects.js?v=4.4.0"></script>
 <script>
 (function(){
 const DAYS = window.DAYS;
@@ -1821,21 +1823,26 @@ CN.scenarios.forEach(x=>{ const day=DAYS.find(d=>d.d===x.day); if(!day||Q[x.id])
 // missed lists and reports keep working; the real structure is in q.xf. They are kept out of the
 // core pools (coreQ) and added only where the multi-part widget can render: Think-mode level
 // quizzes, review, Exam-style practice and the mock exam. Each correct selection is one point.
+// 4.4: type "one" is a scenario with a single best answer (o:[correct, ...wrong]). Any type may
+// carry an optional scenario in x.q, shown above the question.
 const XF_STEM={
   yn:"For each statement, select Yes if it is true. Otherwise, select No. Each correct selection is worth one point.",
   dd:"Select the answer that correctly completes each sentence. Each correct selection is worth one point.",
   multi:"Each correct selection is worth one point.",
+  one:"Choose the best answer.",
   match:"Each option may be used once or not at all. Each correct match is worth one point."};
-function xfParts(x){ return x.type==="yn"?x.rows.length:x.type==="dd"?x.blanks.length:x.type==="multi"?x.n:x.pairs.length; }
+function xfParts(x){ return x.type==="one"?1:x.type==="yn"?x.rows.length:x.type==="dd"?x.blanks.length:x.type==="multi"?x.n:x.pairs.length; }
 function xfQuestionText(x){
-  if(x.type==="yn") return "Yes or No: "+x.rows.map((r,i)=>"("+(i+1)+") "+r[0]).join(" ");
-  if(x.type==="dd") return x.text.replace(/\[(\d)\]/g,"____");
+  const pre=x.q&&(x.type==="yn"||x.type==="dd")?x.q+" ":"";
+  if(x.type==="yn") return pre+"Yes or No: "+x.rows.map((r,i)=>"("+(i+1)+") "+r[0]).join(" ");
+  if(x.type==="dd") return pre+x.text.replace(/\[(\d)\]/g,"____");
   return x.q;
 }
 function xfAnswerText(x){
   if(x.type==="yn") return x.rows.map((r,i)=>"("+(i+1)+") "+(r[1]?"Yes":"No")).join(", ");
   if(x.type==="dd") return x.text.replace(/\[(\d)\]/g,(_,n)=>x.blanks[n-1][0]);
   if(x.type==="multi") return x.o.slice(0,x.n).join("; ");
+  if(x.type==="one") return x.o[0];
   return x.pairs.map(p=>p[0]+" → "+p[1]).join("; ");
 }
 function xfWhyText(x){ return x.type==="yn"?x.rows.map(r=>r[2]).join(" ")+(x.why?" "+x.why:""):x.why||""; }
@@ -1849,7 +1856,7 @@ function xfOrder(x){
   const idx=n=>shuffle(Array.from({length:n},(_,i)=>i));
   if(x.type==="yn") return {rows:idx(x.rows.length)};
   if(x.type==="dd") return {blanks:x.blanks.map(b=>idx(b.length))};
-  if(x.type==="multi") return {o:idx(x.o.length)};
+  if(x.type==="multi"||x.type==="one") return {o:idx(x.o.length)};
   return {left:idx(x.pairs.length),right:idx(x.pairs.length+(x.extra||[]).length)};
 }
 function xfEmpty(x){ return x.type==="multi"?[]:Array.from({length:xfParts(x)},()=>null); }
@@ -1858,7 +1865,7 @@ function xfTouched(x,sel){ return !!sel&&(x.type==="multi"?sel.length>0:sel.some
 // parts[i] is true when that selection is right. ok is the fraction of points earned.
 function xfScore(x,sel){
   sel=sel||xfEmpty(x);
-  const parts=x.type==="yn"?x.rows.map((r,i)=>sel[i]===r[1])
+  const parts=x.type==="one"?[sel[0]===0]:x.type==="yn"?x.rows.map((r,i)=>sel[i]===r[1])
     :x.type==="dd"?x.blanks.map((_,i)=>sel[i]===0)
     :x.type==="multi"?Array.from({length:x.n},(_,i)=>sel.includes(i))
     :x.pairs.map((_,i)=>sel[i]===i);
@@ -1891,6 +1898,14 @@ function xfWidget(q,order,sel,opt){
       kids.push(h("span",{class:"xf-blank"},s,reveal?mark(sc.parts[i]):null,reveal&&!sc.parts[i]?h("span",{class:"xf-fix"},"Answer: "+x.blanks[i][0]):null));
     });
     body=h("p",{class:"xf-sentence"},kids);
+  } else if(x.type==="one"){
+    body=h("div",{class:"opts xf-choices",role:"radiogroup","aria-label":"Choose one"},order.o.map(oi=>{
+      const inp=h("input",{type:"radio",name:uid,disabled:locked?true:null,onchange:e=>{
+        sel[0]=oi; e.target.closest(".xf-choices").querySelectorAll("label").forEach(l=>l.classList.toggle("picked",l.querySelector("input").checked)); changed(); }});
+      inp.checked=sel[0]===oi;
+      const right=oi===0, picked=sel[0]===oi;
+      return h("label",{class:"opt xf-opt"+(picked?" picked":"")+(reveal?(right?" right":picked?" wrong":""):"")},inp,h("span",{},x.o[oi]),
+        reveal&&(right||picked)?mark(right):null); }));
   } else if(x.type==="multi"){
     body=h("div",{class:"opts xf-choices",role:"group","aria-label":"Choose "+x.n},order.o.map(oi=>{
       const inp=h("input",{type:"checkbox",disabled:locked?true:null,onchange:e=>{
@@ -1914,7 +1929,7 @@ function xfWidget(q,order,sel,opt){
         reveal&&!sc.parts[i]?h("span",{class:"xf-fix"},"Answer: "+x.pairs[i][1]):null); }));
   }
   return h("div",{class:"xf xf-"+x.type},
-    x.type==="multi"||x.type==="match"?h("div",{class:"qtext"},x.type==="multi"?x.q:x.q):null,
+    x.q?h("div",{class:"qtext"},x.q):null,
     h("p",{class:"xf-stem"},XF_STEM[x.type]),
     body);
 }
@@ -3219,7 +3234,7 @@ function renderQuizTab(){
     cur.id==="domain"?h("div",{style:"display:flex;flex-direction:column;gap:10px"},
       h("div",{},h("div",{class:"eyebrow",style:"margin-bottom:6px"},"Domain (all levels, including locked ones)"),seg(programDomains().map(d=>[d,d]),cur.dom,v=>ui.quiz.dom=v)),
       h("div",{},h("div",{class:"eyebrow",style:"margin-bottom:6px"},"Which questions"),seg([["all","All"],["unseen","Not seen yet"],["missed","Missed before"],["due","Due for review"]],ui.quiz.filter||"all",v=>ui.quiz.filter=v))):null,
-    cur.id==="xf"?h("p",{class:"muted",style:"margin:-4px 0 0;font-size:calc(13px*var(--ts,1));max-width:66ch"},"The multi-part formats Microsoft exams use alongside multiple choice: Yes/No statement sets, drop-down sentences, choose two, and matching. Each correct selection is worth one point. These always run untimed with the explanation after each answer. Original questions, not Microsoft's.")
+    cur.id==="xf"?h("p",{class:"muted",style:"margin:-4px 0 0;font-size:calc(13px*var(--ts,1));max-width:66ch"},"Harder, exam-style questions: scenarios with one best answer, Yes/No statement sets, drop-down sentences, choose two, and matching. Each correct selection is worth one point. These always run untimed with the explanation after each answer. Original questions, not taken from any real exam.")
     :h("div",{},h("div",{class:"eyebrow",style:"margin-bottom:6px"},"Mode"),seg(modeChoices,ui.quiz.mode,v=>ui.quiz.mode=v),h("p",{class:"muted",style:"margin:6px 0 0;font-size:calc(13px*var(--ts,1))"},MODES[ui.quiz.mode].desc)),
     h("div",{},h("div",{class:"eyebrow",style:"margin-bottom:6px"},"How many"),seg([[5,"5"],[10,"10"],[20,"20"],[40,"40"],[999,"All"]],ui.quiz.n,v=>ui.quiz.n=v)),
     h("p",{class:"muted",style:"margin:0;font-size:calc(13px*var(--ts,1))"},avail+" questions in this pool"+(avail&&wantN>avail?" (so the session will be "+avail+"; nothing repeats)":"")+". Order and answer positions reshuffle every run, and questions you've missed or never seen come up more often."),
@@ -3527,7 +3542,7 @@ function renderRun(){
     const now=rulesFor(state.prestige).explainTiming==="immediate", sel=xfSel();
     kids.push(xfWidget(q,it.xo,sel,{locked:!!a,reveal:!!a&&now,onChange:xfSyncSubmit}));
     if(!a) kids.push(h("div",{class:"actions"},h("button",{class:"btn primary",id:"xfsubmit",disabled:xfComplete(q.xf,sel)?null:true,onclick:answerXf},"Submit answer"),
-      h("span",{class:"xf-need",id:"xfneed",style:xfComplete(q.xf,sel)?"visibility:hidden":null},q.xf.type==="multi"?"Choose "+q.xf.n+" to submit.":"Answer every part to submit.")));
+      h("span",{class:"xf-need",id:"xfneed",style:xfComplete(q.xf,sel)?"visibility:hidden":null},q.xf.type==="multi"?"Choose "+q.xf.n+" to submit.":q.xf.type==="one"?"Choose an answer to submit.":"Answer every part to submit.")));
     else {
       if(now) kids.push(h("div",{class:"why"+(a.ok===1?"":" bad"),id:"xf-result",tabindex:"-1"},h("b",{},xfVerdict(a.xf)),q.xf.why||""));
       kids.push(h("div",{class:"actions"},h("button",{class:"btn primary",id:"nextbtn",onclick:next},run.i<run.list.length-1?"Next →":"See results")));
@@ -4557,7 +4572,7 @@ function libTools(tr,dom){
       {id:"blitz",icon:"bolt",name:"Speed round",sub:"Timed, one question at a time",count:nq(qs.length),ok:qs.length>0,go:()=>libQuiz(qs,"blitz",20,"Speed round")},
       {id:"written",icon:"pen",name:"Written recall",sub:"No choices. Answer from memory, then grade it",count:nq(qs.length),ok:qs.length>0,go:()=>libQuiz(qs,"written",10,"Written recall")},
       !rw.length?null:{id:"rw",icon:"brief",name:"Scenarios",sub:"Workplace situations: spot it, pick the next step",count:nq(rw.length),ok:rw.length>0,go:()=>libQuiz(rw,"think",10,"Scenarios")},
-      xf.length?{id:"xf",icon:"stack",name:"Exam-style",sub:"Yes/No sets, drop-downs, choose two, matching",count:nq(xf.length),ok:true,go:()=>libQuiz(xf,"think",10,"Exam-style")}:null,
+      xf.length?{id:"xf",icon:"stack",name:"Exam-style",sub:"Scenarios, Yes/No sets, drop-downs, matching",count:nq(xf.length),ok:true,go:()=>libQuiz(xf,"think",10,"Exam-style")}:null,
       {id:"missed",icon:"redo",name:"My misses",sub:"Only questions you've gotten wrong before",count:missed.length?nq(missed.length):"None yet",ok:missed.length>0,go:()=>libQuiz(missed,"think",20,"My misses")}]],
     tr==="sec"&&dom==="all"||tr==="sec"&&/Architecture|Threats|Operations/.test(dom)?["Hands-on",[
       {id:"ports",icon:"plug",name:"Port Lab",sub:"Type the port for a real task, or pick the secure swap",count:(window.PORTLAB?PORTLAB.ports.length:0)+" ports",ok:true,go:()=>libGo(()=>goTab("ports"))},
@@ -5865,8 +5880,8 @@ const MOCK_SPEC = {
   // weights (10-15 / 25-30 / 35-40 / 20-25%). xf = how many of each domain are exam-style.
   sc:{n:50,minutes:45,mix:{"Concepts":6,"Entra":14,"Security solutions":19,"Compliance":11},xf:{"Concepts":2,"Entra":6,"Security solutions":8,"Compliance":4}},
   // CCST: Cisco gives 50 minutes and publishes no question count or domain weights, so 50 in 50,
-  // spread evenly across the six exam-topic domains.
-  ccst:{n:50,minutes:50,mix:{"1 Standards & concepts":8,"2 Addressing":9,"3 Endpoints & media":8,"4 Infrastructure":9,"5 Diagnosing problems":8,"6 Security":8}},
+  // spread evenly across the six exam-topic domains. 4.4: 20 of the 50 are harder exam-style scenarios.
+  ccst:{n:50,minutes:50,mix:{"1 Standards & concepts":8,"2 Addressing":9,"3 Endpoints & media":8,"4 Infrastructure":9,"5 Diagnosing problems":8,"6 Security":8},xf:{"1 Standards & concepts":3,"2 Addressing":4,"3 Endpoints & media":3,"4 Infrastructure":4,"5 Diagnosing problems":3,"6 Security":3}},
   sec:{n:90,minutes:90,pbq:3,mix:{"1 General concepts":11,"2 Threats & vulns":20,"3 Architecture":16,"4 Operations":25,"5 Program mgmt":18}}
 };
 let mockRun=null, mockTick=null;
@@ -6011,9 +6026,10 @@ function mockItemDetail(it,i){
   let parts;
   if(x.type==="yn") parts=x.rows.map((r,j)=>({prompt:r[0],yourAnswer:none(sel[j])?null:(sel[j]?"Yes":"No"),correctAnswer:r[1]?"Yes":"No",correct:sc.parts[j],why:r[2]}));
   else if(x.type==="dd") parts=x.blanks.map((b,j)=>({prompt:"Blank "+(j+1),options:b.slice(),yourAnswer:none(sel[j])?null:b[sel[j]],correctAnswer:b[0],correct:sc.parts[j]}));
+  else if(x.type==="one") parts=[{prompt:x.q,options:x.o.slice(),yourAnswer:none(sel[0])?null:x.o[sel[0]],correctAnswer:x.o[0],correct:sc.parts[0]}];
   else if(x.type==="multi") parts=x.o.map((o,j)=>({prompt:o,yourAnswer:sel.includes(j)?"selected":"not selected",correctAnswer:j<x.n?"selected":"not selected",correct:sel.includes(j)===(j<x.n)}));
   else { const rights=x.pairs.map(p=>p[1]).concat(x.extra||[]); parts=x.pairs.map((p,j)=>({prompt:p[0],options:rights.slice(),yourAnswer:none(sel[j])?null:rights[sel[j]],correctAnswer:p[1],correct:sc.parts[j]})); }
-  return Object.assign(base,{type:{yn:"yes-no",dd:"drop-down",multi:"choose-"+x.n,match:"matching"}[x.type],question:x.type==="dd"?x.text:x.type==="yn"?XF_STEM.yn:x.q,parts,correct:sc.ok===1,why:x.why||null});
+  return Object.assign(base,{type:{yn:"yes-no",dd:"drop-down",multi:"choose-"+x.n,match:"matching",one:"scenario"}[x.type],question:x.type==="dd"?(x.q?x.q+" ":"")+x.text:x.type==="yn"?(x.q?x.q+" ":"")+XF_STEM.yn:x.q,parts,correct:sc.ok===1,why:x.why||null});
 }
 function buildMockFile(){
   const r=mockRun.rec, title=d=>{ const day=DAYS.find(x=>x.d===d); return day?day.title:null; };
