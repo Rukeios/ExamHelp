@@ -3,6 +3,14 @@
 // tag: "feature" | "content" | "fix" | "balance"
 window.PATCHNOTES = [
 
+{ v:"4.4.0", date:"2026-12-16", title:"Harder CCST questions", tag:"content", items:[
+  "55 new exam-style CCST questions, harder than the level quizzes. Most are short scenarios where you have to work something out, like which subnet an address is in, before you can answer.",
+  "Extra subnetting practice in Addressing: network and broadcast addresses, host counts, whether two devices share a subnet, and whether a gateway is valid.",
+  "New question format: a scenario with one best answer. Yes/No and drop-down questions can now open with a scenario too.",
+  "20 of the 50 questions in the CCST mock are now these harder ones, and the mock prefers ones you haven't seen.",
+  "Find them under Exam-style in the Library, or in Think-mode level quizzes."
+]},
+
 { v:"4.3.0", date:"2026-12-11", title:"CCST: troubleshooting and security", tag:"content", items:[
   "CCST Networking now covers all six exam domains, with 8 new levels (Levels 27-34) and an interactive lesson for each.",
   "Part 9 · Cisco devices and troubleshooting: IOS modes and show commands, reading ping and tracert output, port lights and interface status, a step-by-step troubleshooting method, and the tell-tale signs of common network problems.",

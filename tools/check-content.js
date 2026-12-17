@@ -7,7 +7,7 @@ const fs=require("fs"), path=require("path");
 const ROOT=path.resolve(__dirname,"..");
 global.window=global;
 const extra=fs.readdirSync(ROOT).filter(f=>/^data-(cn|xf)-sec-.*\.js$/.test(f)).sort();
-["data.js","data-ccst-1.js","data-ccst-2.js","data-ccst-3.js","data-extra.js","data-pack2.js","data-pack3.js","data-pack4-sc.js","data-pack5-net.js","data-lessons.js","data-lessons-2.js","data-lessons-3.js"].concat(fs.readdirSync(ROOT).filter(f=>/^data-lessons-sec-.*\.js$/.test(f)).sort(),["data-cn-sc.js","data-cn-compare.js","data-cn-sc-scenarios.js","data-cn-sc-checks.js","data-cn-sc-checks-2.js","data-xf-sc.js"],extra,["data-links.js","data-cn-ccst-1.js","data-cn-ccst-2.js","data-cn-ccst-3.js"]).forEach(f=>{
+["data.js","data-ccst-1.js","data-ccst-2.js","data-ccst-3.js","data-extra.js","data-pack2.js","data-pack3.js","data-pack4-sc.js","data-pack5-net.js","data-lessons.js","data-lessons-2.js","data-lessons-3.js"].concat(fs.readdirSync(ROOT).filter(f=>/^data-lessons-sec-.*\.js$/.test(f)).sort(),["data-cn-sc.js","data-cn-compare.js","data-cn-sc-scenarios.js","data-cn-sc-checks.js","data-cn-sc-checks-2.js","data-xf-sc.js","data-xf-ccst.js"],extra,["data-links.js","data-cn-ccst-1.js","data-cn-ccst-2.js","data-cn-ccst-3.js"]).forEach(f=>{
   const p=path.join(ROOT,f); if(fs.existsSync(p)) eval(fs.readFileSync(p,"utf8"));
 });
 const packs=window.CN_PACKS||[], fail=[], warn=[];
@@ -124,6 +124,7 @@ if(warn.length) console.log(warn.length+" warning(s):\n  "+warn.slice(0,30).join
     else if(x.type==="dd"){ const marks=(x.text.match(/\[\d\]/g)||[]).length; if(marks!==(x.blanks||[]).length||!marks) fail.push(`${where}: ${marks} blanks in text, ${(x.blanks||[]).length} in data`);
       (x.blanks||[]).forEach((b,i)=>{ if(b.length<3||new Set(b).size!==b.length) fail.push(`${where}: blank ${i+1} needs 3 distinct options`); }); }
     else if(x.type==="multi"){ if(!(x.n>=2&&x.o&&x.o.length>=x.n+2)||new Set(x.o).size!==x.o.length) fail.push(`${where}: needs n>=2 and at least n+2 distinct options`); if(!x.q) fail.push(`${where}: no question`); }
+    else if(x.type==="one"){ if(!x.q) fail.push(`${where}: no scenario`); if(!(x.o&&x.o.length>=4)||new Set(x.o).size!==x.o.length) fail.push(`${where}: needs 4+ distinct options`); }
     else if(x.type==="match"){ const rights=(x.pairs||[]).map(q=>q[1]).concat(x.extra||[]); if((x.pairs||[]).length<3||new Set(rights).size!==rights.length) fail.push(`${where}: needs 3+ pairs with distinct options`); if(!x.q) fail.push(`${where}: no question`); }
     else fail.push(`${where}: unknown type ${x.type}`);
   });
