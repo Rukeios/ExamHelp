@@ -3,6 +3,11 @@
 // tag: "feature" | "content" | "fix" | "balance"
 window.PATCHNOTES = [
 
+{ v:"4.4.1", date:"2026-12-17", title:"Scenario questions look like the rest", tag:"fix", items:[
+  "Scenario questions now use the same numbered answer cards as every other multiple-choice question, so the mock looks the same from question to question.",
+  "In quizzes they answer as soon as you tap, with no extra Submit step, and the 1-4 keys work on them too."
+]},
+
 { v:"4.4.0", date:"2026-12-16", title:"Harder CCST questions", tag:"content", items:[
   "55 new exam-style CCST questions, harder than the level quizzes. Most are short scenarios where you have to work something out, like which subnet an address is in, before you can answer.",
   "Extra subnetting practice in Addressing: network and broadcast addresses, host counts, whether two devices share a subnet, and whether a gateway is valid.",
