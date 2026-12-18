@@ -3,6 +3,12 @@
 // tag: "feature" | "content" | "fix" | "balance"
 window.PATCHNOTES = [
 
+{ v:"4.5.0", date:"2026-12-18", title:"A fresh batch of CCST scenarios", tag:"content", items:[
+  "55 more exam-style CCST questions with new scenarios, across all six domains. That makes 110 in all.",
+  "13 more on addressing: usable ranges, host counts, which address can't be assigned, same-subnet checks, and IPv6 formats.",
+  "The CCST mock now has 24 of these harder questions out of 50, and it picks ones you haven't answered yet."
+]},
+
 { v:"4.4.1", date:"2026-12-17", title:"Scenario questions look like the rest", tag:"fix", items:[
   "Scenario questions now use the same numbered answer cards as every other multiple-choice question, so the mock looks the same from question to question.",
   "In quizzes they answer as soon as you tap, with no extra Submit step, and the 1-4 keys work on them too."
