@@ -3,6 +3,11 @@
 // tag: "feature" | "content" | "fix" | "balance"
 window.PATCHNOTES = [
 
+{ v:"4.6.1", date:"2026-12-18", title:"No more Google Fonts", tag:"fix", items:[
+  "The Subnet Lab and the class roster now use fonts served from this site instead of Google Fonts, so opening them no longer contacts Google.",
+  "The Privacy page is updated to match."
+]},
+
 { v:"4.6.0", date:"2026-12-18", title:"UI and UX pass", tag:"design", items:[
   "Your picked answer is obvious now: a solid stripe, a filled number and a \"Your answer\" tag.",
   "Mock exams show a progress bar with how many questions you've answered, how many are left and how many you've flagged.",
