@@ -1236,6 +1236,36 @@ html.a11y-hyper{--body:"Atkinson Hyperlegible",system-ui,sans-serif;--display:"A
 html.a11y-roomy body{letter-spacing:.012em;word-spacing:.06em}
 html.a11y-roomy :is(p,li,dd,dt,.say,.ex,.qtext,.qctx,.opt,.pp-opt,.pp-s,.hero-sub,.pilot-lead,.why,.pp-fb,td,th){line-height:1.8!important}
 html.a11y-roomy :is(p+p){margin-top:.6em}
+
+/* ---------- 4.6 UI/UX pass ---------- */
+/* 1. picked answer: obvious at a glance (stripe, filled number, "Your answer" tag) */
+.opt.mock-picked{border-color:var(--sc);background:var(--scbg);box-shadow:0 0 0 1px var(--sc),inset 4px 0 0 var(--sc)}
+.opt.mock-picked .k{background:var(--sc);border-color:var(--sc);color:var(--surface);font-weight:700}
+.opt.mock-picked::after{content:"✓ Your answer";margin-left:auto;padding-left:8px;align-self:center;white-space:nowrap;font:600 calc(12px*var(--ts,1)) var(--body);color:var(--sc)}
+@media (max-width:420px){.opt.mock-picked::after{content:"✓"}}
+/* 2. mock progress */
+.mprog{display:flex;flex-direction:column;gap:6px}
+.mprog-bar{position:relative;height:8px;border-radius:999px;background:var(--sunk);overflow:hidden}
+.mprog-bar i{position:absolute;inset:0 auto 0 0;background:var(--sc);border-radius:inherit;transition:width .25s ease-out}
+.mprog-bar b{position:absolute;top:0;bottom:0;width:3px;margin-left:-1px;background:var(--ink);border-radius:2px}
+.mprog-txt{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:calc(13px*var(--ts,1));color:var(--muted)}
+.mprog-txt b{color:var(--ink)}
+/* 4. sticky action bar during a mock, so Next/Submit never scroll away */
+.mock-actions{position:sticky;bottom:0;z-index:6;margin:0 -24px -24px;padding:12px 24px calc(12px + env(safe-area-inset-bottom));
+  background:color-mix(in srgb,var(--surface) 94%,transparent);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-top:1px solid var(--line);
+  display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;border-radius:0 0 var(--r-md,10px) var(--r-md,10px)}
+@media (max-width:720px){body:not(.campaign-mode):not(.onboarding) .mock-actions{bottom:calc(68px + env(safe-area-inset-bottom));padding-bottom:10px}}
+.lbl-short{display:none}
+@media (max-width:520px){.mock-actions{flex-wrap:nowrap}.mock-actions .row{flex-wrap:nowrap;gap:6px}.mock-actions .btn{padding-left:12px;padding-right:12px}.lbl-full{display:none}.lbl-short{display:inline}}
+/* 5. hold to confirm */
+.holdbtn{position:relative;overflow:hidden;isolation:isolate;touch-action:none;user-select:none;-webkit-user-select:none}
+.holdbtn::before{content:"";position:absolute;inset:0;z-index:-1;background:color-mix(in srgb,var(--bad) 35%,transparent);transform:scaleX(0);transform-origin:left}
+.holdbtn.holding::before{transform:scaleX(1);transition:transform 1.2s linear}
+/* 6. check mark draws itself on a correct answer */
+.opt.right .k.ck{display:inline-flex;align-items:center;justify-content:center;border-color:var(--ok);color:var(--ok);padding:1px 3px}
+.ckdraw{width:1.1em;height:1.1em}
+.ckdraw path{fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:24;stroke-dashoffset:24;animation:ckdraw .35s .05s ease-out forwards}
+@keyframes ckdraw{to{stroke-dashoffset:0}}
 /* calm mode mirrors the reduce-motion rules */
 html.a11y-calm *,html.a11y-calm *::before,html.a11y-calm *::after{transition:none!important;animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;scroll-behavior:auto!important}
 html.a11y-calm .eh-fx-ring{display:none}
@@ -1244,7 +1274,9 @@ html.a11y-calm .enc-card:hover{transform:none}
 /* header button */
 .a11ybtn{display:inline-flex;align-items:center;gap:5px}
 .a11y-ico{width:18px;height:18px;flex:0 0 auto}
-@media (max-width:520px){.a11ybtn .a11y-lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.a11ybtn{min-width:28px;min-height:28px;justify-content:center}}
+/* 4.6: the icon keeps a visible label on phones too (a short one) */
+.a11ybtn .a11y-short{display:none}
+@media (max-width:520px){.a11ybtn .a11y-lbl{display:none}.a11ybtn .a11y-short{display:inline}.a11ybtn{min-height:28px}}
 /* dialog */
 .a11y-modal{max-height:86vh;max-width:680px}
 .a11y-group{display:flex;flex-direction:column;gap:2px;border-top:1px solid var(--line);padding-top:10px}
@@ -1685,70 +1717,70 @@ nav.tabs .tab-ic svg{width:22px;height:22px}
   </footer>
 </div>
 
-<script src="data.js?v=4.5.0"></script>
-<script src="data-extra.js?v=4.5.0"></script>
-<script src="data-pack2.js?v=4.5.0"></script>
-<script src="data-pack3.js?v=4.5.0"></script>
-<script src="data-pack4-sc.js?v=4.5.0"></script>
-<script src="data-pack5-net.js?v=4.5.0"></script>
-<script src="data-acronyms.js?v=4.5.0"></script>
-<script src="data-patchnotes.js?v=4.5.0"></script>
-<script src="data-bosses.js?v=4.5.0"></script>
+<script src="data.js?v=4.6.0"></script>
+<script src="data-extra.js?v=4.6.0"></script>
+<script src="data-pack2.js?v=4.6.0"></script>
+<script src="data-pack3.js?v=4.6.0"></script>
+<script src="data-pack4-sc.js?v=4.6.0"></script>
+<script src="data-pack5-net.js?v=4.6.0"></script>
+<script src="data-acronyms.js?v=4.6.0"></script>
+<script src="data-patchnotes.js?v=4.6.0"></script>
+<script src="data-bosses.js?v=4.6.0"></script>
 <!-- corrections overlays: load after every bank -->
-<script src="data-daymissions.js?v=4.5.0"></script>
-<script src="data-campaign-flags.js?v=4.5.0"></script>
-<script src="data-campaign-endings.js?v=4.5.0"></script>
-<script src="data-fixes-01.js?v=4.5.0"></script>
-<script src="data-fixes-02.js?v=4.5.0"></script>
-<script src="data-fixes-03.js?v=4.5.0"></script>
-<script src="data-fixes-04.js?v=4.5.0"></script>
-<script src="data-lessons.js?v=4.5.0"></script>
-<script src="data-lessons-2.js?v=4.5.0"></script>
-<script src="data-lessons-3.js?v=4.5.0"></script>
-<script src="data-lessons-beta-7.js?v=4.5.0"></script>
-<script src="data-lessons-sec-1.js?v=4.5.0"></script>
-<script src="data-lessons-sec-2.js?v=4.5.0"></script>
-<script src="data-lessons-sec-3.js?v=4.5.0"></script>
-<script src="data-lessons-sec-4.js?v=4.5.0"></script>
-<script src="data-lessons-beta-sec-net.js?v=4.5.0"></script>
-<script src="data-lessons-ccst-1.js?v=4.5.0"></script>
-<script src="data-lessons-ccst-2.js?v=4.5.0"></script>
-<script src="data-lessons-ccst-3.js?v=4.5.0"></script>
-<script src="data-cn-sc.js?v=4.5.0"></script>
-<script src="data-cn-compare.js?v=4.5.0"></script>
-<script src="data-cn-sc-scenarios.js?v=4.5.0"></script>
-<script src="data-cn-sc-checks.js?v=4.5.0"></script>
-<script src="data-cn-sc-checks-2.js?v=4.5.0"></script>
-<script src="data-cn-sec-1.js?v=4.5.0"></script>
-<script src="data-cn-sec-1-cmp.js?v=4.5.0"></script>
-<script src="data-cn-sec-1-scen.js?v=4.5.0"></script>
-<script src="data-cn-sec-2.js?v=4.5.0"></script>
-<script src="data-cn-sec-2-cmp.js?v=4.5.0"></script>
-<script src="data-cn-sec-2-scen.js?v=4.5.0"></script>
-<script src="data-cn-sec-3.js?v=4.5.0"></script>
-<script src="data-cn-sec-3-cmp.js?v=4.5.0"></script>
-<script src="data-cn-sec-3-scen.js?v=4.5.0"></script>
-<script src="data-cn-sec-4.js?v=4.5.0"></script>
-<script src="data-cn-sec-4-cmp.js?v=4.5.0"></script>
-<script src="data-cn-sec-4-scen.js?v=4.5.0"></script>
-<script src="data-xf-sc.js?v=4.5.0"></script>
-<script src="data-xf-ccst.js?v=4.5.0"></script>
-<script src="data-xf-ccst-2.js?v=4.5.0"></script>
-<script src="data-xf-sec-1.js?v=4.5.0"></script>
-<script src="data-xf-sec-2.js?v=4.5.0"></script>
-<script src="data-xf-sec-3.js?v=4.5.0"></script>
-<script src="data-xf-sec-4.js?v=4.5.0"></script>
-<script src="data-ccst-1.js?v=4.5.0"></script>
-<script src="data-ccst-2.js?v=4.5.0"></script>
-<script src="data-ccst-3.js?v=4.5.0"></script>
-<script src="data-links.js?v=4.5.0"></script>
-<script src="data-cn-ccst-1.js?v=4.5.0"></script>
-<script src="data-cn-ccst-2.js?v=4.5.0"></script>
-<script src="data-cn-ccst-3.js?v=4.5.0"></script>
-<script src="data-portlab.js?v=4.5.0"></script>
-<script src="data-pbq-sec.js?v=4.5.0"></script>
-<script src="data-sims.js?v=4.5.0"></script>
-<script src="examhelp-effects.js?v=4.5.0"></script>
+<script src="data-daymissions.js?v=4.6.0"></script>
+<script src="data-campaign-flags.js?v=4.6.0"></script>
+<script src="data-campaign-endings.js?v=4.6.0"></script>
+<script src="data-fixes-01.js?v=4.6.0"></script>
+<script src="data-fixes-02.js?v=4.6.0"></script>
+<script src="data-fixes-03.js?v=4.6.0"></script>
+<script src="data-fixes-04.js?v=4.6.0"></script>
+<script src="data-lessons.js?v=4.6.0"></script>
+<script src="data-lessons-2.js?v=4.6.0"></script>
+<script src="data-lessons-3.js?v=4.6.0"></script>
+<script src="data-lessons-beta-7.js?v=4.6.0"></script>
+<script src="data-lessons-sec-1.js?v=4.6.0"></script>
+<script src="data-lessons-sec-2.js?v=4.6.0"></script>
+<script src="data-lessons-sec-3.js?v=4.6.0"></script>
+<script src="data-lessons-sec-4.js?v=4.6.0"></script>
+<script src="data-lessons-beta-sec-net.js?v=4.6.0"></script>
+<script src="data-lessons-ccst-1.js?v=4.6.0"></script>
+<script src="data-lessons-ccst-2.js?v=4.6.0"></script>
+<script src="data-lessons-ccst-3.js?v=4.6.0"></script>
+<script src="data-cn-sc.js?v=4.6.0"></script>
+<script src="data-cn-compare.js?v=4.6.0"></script>
+<script src="data-cn-sc-scenarios.js?v=4.6.0"></script>
+<script src="data-cn-sc-checks.js?v=4.6.0"></script>
+<script src="data-cn-sc-checks-2.js?v=4.6.0"></script>
+<script src="data-cn-sec-1.js?v=4.6.0"></script>
+<script src="data-cn-sec-1-cmp.js?v=4.6.0"></script>
+<script src="data-cn-sec-1-scen.js?v=4.6.0"></script>
+<script src="data-cn-sec-2.js?v=4.6.0"></script>
+<script src="data-cn-sec-2-cmp.js?v=4.6.0"></script>
+<script src="data-cn-sec-2-scen.js?v=4.6.0"></script>
+<script src="data-cn-sec-3.js?v=4.6.0"></script>
+<script src="data-cn-sec-3-cmp.js?v=4.6.0"></script>
+<script src="data-cn-sec-3-scen.js?v=4.6.0"></script>
+<script src="data-cn-sec-4.js?v=4.6.0"></script>
+<script src="data-cn-sec-4-cmp.js?v=4.6.0"></script>
+<script src="data-cn-sec-4-scen.js?v=4.6.0"></script>
+<script src="data-xf-sc.js?v=4.6.0"></script>
+<script src="data-xf-ccst.js?v=4.6.0"></script>
+<script src="data-xf-ccst-2.js?v=4.6.0"></script>
+<script src="data-xf-sec-1.js?v=4.6.0"></script>
+<script src="data-xf-sec-2.js?v=4.6.0"></script>
+<script src="data-xf-sec-3.js?v=4.6.0"></script>
+<script src="data-xf-sec-4.js?v=4.6.0"></script>
+<script src="data-ccst-1.js?v=4.6.0"></script>
+<script src="data-ccst-2.js?v=4.6.0"></script>
+<script src="data-ccst-3.js?v=4.6.0"></script>
+<script src="data-links.js?v=4.6.0"></script>
+<script src="data-cn-ccst-1.js?v=4.6.0"></script>
+<script src="data-cn-ccst-2.js?v=4.6.0"></script>
+<script src="data-cn-ccst-3.js?v=4.6.0"></script>
+<script src="data-portlab.js?v=4.6.0"></script>
+<script src="data-pbq-sec.js?v=4.6.0"></script>
+<script src="data-sims.js?v=4.6.0"></script>
+<script src="examhelp-effects.js?v=4.6.0"></script>
 <script>
 (function(){
 const DAYS = window.DAYS;
@@ -2250,7 +2282,7 @@ function closeA11y(){ a11yOpen=false; render(); const b=document.getElementById(
 function a11ySet(id,k,v){ a11yFocusId=id; setA11y(k,v); }
 function renderA11yButton(){
   const b=document.getElementById("a11ybtn"); if(!b) return;
-  if(!b.firstChild||b.dataset.ready!=="1"){ b.replaceChildren(a11yIcon("person"),h("span",{class:"a11y-lbl"},"Accessibility")); b.dataset.ready="1"; b.onclick=openA11y; }
+  if(!b.firstChild||b.dataset.ready!=="1"){ b.replaceChildren(a11yIcon("person"),h("span",{class:"a11y-lbl"},"Accessibility"),h("span",{class:"a11y-short","aria-hidden":"true"},"Display")); b.dataset.ready="1"; b.onclick=openA11y; }
 }
 function renderA11yModal(){
   const mount=document.getElementById("a11yModal"); if(!mount) return;
@@ -3173,7 +3205,7 @@ function prestigeBanner(){
       h("p",{class:"muted",style:"margin:0;font-size:calc(13px*var(--ts,1))"},"Resets: level completion, mock exam unlocks, campaign mission completion, current run progress."),
       h("p",{class:"muted",style:"margin:0;font-size:calc(13px*var(--ts,1))"},"Kept forever: every quiz attempt and all statistics, your saved custom questions, your prestige tier, and your rank/XP progress."),
       h("div",{class:"actions"},
-        h("button",{class:"btn primary",onclick:doPrestige},"Confirm prestige"),
+        holdBtn("Confirm prestige",doPrestige,"primary"),
         h("button",{class:"btn",onclick:()=>{prestigeConfirmOpen=false;render();}},"Cancel"))):null);
 }
 function modesCompleted(scopeId){
@@ -3576,7 +3608,8 @@ function renderRun(){
     kids.push(h("div",{class:"opts"},it.order.map((oi,pos)=>{
       let cls="opt";
       if(a){ if(oi===q.a) cls+=" right"; else if(oi===a.pick) cls+=" wrong"; }
-      return h("button",{class:cls,disabled:a?true:null,onclick:()=>answer(oi)},h("span",{class:"k"},pos+1),h("span",{},q.o[oi]));
+      const kk=a&&oi===q.a?h("span",{class:"k ck"},ckSvg(),h("span",{class:"sr-only"},"Correct answer, option "+(pos+1))):h("span",{class:"k"},pos+1);
+      return h("button",{class:cls,disabled:a?true:null,onclick:()=>answer(oi)},kk,h("span",{},q.o[oi]));
     })));
     if(a&&run.mode==="think"){
       const now=rulesFor(state.prestige).explainTiming==="immediate";
@@ -3758,6 +3791,40 @@ function renderResult(){
   return h("div",{style:"display:flex;flex-direction:column;gap:16px"},out);
 }
 
+
+// ---------- 4.6 UI/UX helpers ----------
+const motionOK=()=>!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)&&!document.documentElement.classList.contains("a11y-calm");
+// Check mark that draws itself (used on the right answer once a quiz question is answered).
+function ckSvg(){ const ns="http://www.w3.org/2000/svg", sv=document.createElementNS(ns,"svg"), p=document.createElementNS(ns,"path");
+  sv.setAttribute("viewBox","0 0 24 24"); sv.setAttribute("class","ckdraw"); sv.setAttribute("aria-hidden","true"); p.setAttribute("d","M5 12.5l4.5 4.5L19 7.5"); sv.appendChild(p); return sv; }
+// Hold-to-confirm for actions that wipe progress: press and hold 1.2 s (mouse, touch, or Enter/Space).
+function holdBtn(label,onConfirm,cls){
+  const ms=1200; let t=null;
+  const b=h("button",{class:"btn holdbtn "+(cls||""),type:"button","aria-label":label+" (press and hold)"},h("span",{class:"hold-lbl"},"Hold to "+label.charAt(0).toLowerCase()+label.slice(1)));
+  const lbl=()=>b.querySelector(".hold-lbl");
+  const start=e=>{ if(t) return; if(e&&e.type==="pointerdown"){ e.preventDefault(); try{b.setPointerCapture(e.pointerId);}catch(_){} }
+    b.classList.add("holding"); lbl().textContent="Keep holding…"; t=setTimeout(()=>{ t=null; b.classList.remove("holding"); onConfirm(); },ms); };
+  const stop=()=>{ if(!t) return; clearTimeout(t); t=null; b.classList.remove("holding"); lbl().textContent="Hold to "+label.charAt(0).toLowerCase()+label.slice(1); };
+  b.addEventListener("pointerdown",start); ["pointerup","pointercancel","pointerleave"].forEach(ev=>b.addEventListener(ev,stop));
+  b.addEventListener("keydown",e=>{ if((e.key==="Enter"||e.key===" ")&&!e.repeat){ e.preventDefault(); start(); } });
+  b.addEventListener("keyup",e=>{ if(e.key==="Enter"||e.key===" ") stop(); });
+  b.addEventListener("click",e=>e.preventDefault());
+  return b;
+}
+// Numbers that count up (XP, mock scores). Each element animates once per new value.
+const countSeen=new Map();
+function countUps(){
+  document.querySelectorAll("[data-count-to]").forEach(el=>{
+    const to=+el.dataset.countTo, key=el.dataset.countKey||"", fmt=el.dataset.countFmt||"";
+    const show=v=>{ el.textContent=(fmt==="comma"?Math.round(v).toLocaleString():String(Math.round(v))); };
+    const from=countSeen.has(key)?countSeen.get(key):(el.dataset.countFrom!=null?+el.dataset.countFrom:to);
+    countSeen.set(key,to);
+    if(!motionOK()||from===to||!key){ show(to); return; }
+    const t0=performance.now(), dur=Math.min(900,350+Math.abs(to-from)*12);
+    const step=now=>{ const k=Math.min(1,(now-t0)/dur), e=1-Math.pow(1-k,3); show(from+(to-from)*e); if(k<1&&el.isConnected) requestAnimationFrame(step); };
+    show(from); requestAnimationFrame(step);
+  });
+}
 // ---------- game layer ----------
 function byokGet(){try{return JSON.parse(localStorage.getItem(LS+".byok")||"null");}catch(e){return null;}}
 function byokSet(v){try{localStorage.setItem(LS+".byok",JSON.stringify(v));}catch(e){}}
@@ -4171,7 +4238,7 @@ function guidedFooter(){
   return h("div",{class:"trap"},h("div",{class:"eyebrow"},"Start a new campaign run?"),
     h("p",{style:"margin:4px 0 10px"},"This wipes this run's decisions and story progress so you can go for a different ending. Your quiz history, stats, cleared levels and boss wins are not touched."),
     h("div",{class:"actions"},
-      h("button",{class:"btn primary",onclick:()=>{state.guided=freshGuided(g);guidedResetOpen=false;guidedAck=false;saveProgress();render();window.scrollTo(0,0);}},"Yes, start over"),
+      holdBtn("Start over",()=>{state.guided=freshGuided(g);guidedResetOpen=false;guidedAck=false;saveProgress();render();window.scrollTo(0,0);},"primary"),
       h("button",{class:"btn",onclick:()=>{guidedResetOpen=false;render();}},"Cancel")));
 }
 function guidedPanel(kids){ return h("div",{style:"display:flex;flex-direction:column;gap:14px"},
@@ -4683,7 +4750,7 @@ function xpCard(){
   return h("section",{class:"xp-card","aria-label":"Rank and XP"},
     h("div",{class:"xp-badge","aria-hidden":"true"},h("small",{},"RANK"),h("b",{class:"tabnum"},String(i+1))),
     h("div",{class:"xp-main"},
-      h("div",{class:"xp-top"},h("b",{class:"xp-name"},name),h("span",{class:"xp-num tabnum"},xp.toLocaleString()+(nx?" / "+nx[1].toLocaleString():"")+" XP")),
+      h("div",{class:"xp-top"},h("b",{class:"xp-name"},name),h("span",{class:"xp-num tabnum"},h("span",{"data-count-to":String(xp),"data-count-key":"xp","data-count-fmt":"comma"},xp.toLocaleString()),(nx?" / "+nx[1].toLocaleString():"")+" XP")),
       h("div",{class:"xp-bar",role:"progressbar","aria-valuemin":"0","aria-valuemax":String(span),"aria-valuenow":String(into),"aria-label":nx?(nx[1]-xp)+" XP to "+nx[0]:"Top rank"},h("i",{style:"width:"+p+"%;--p:"+p})),
       h("div",{class:"xp-sub"},h("span",{},nx?(nx[1]-xp).toLocaleString()+" XP to "+nx[0]:"Top rank reached"),
         h("span",{class:"tabnum"},"Today +"+today+" XP"+(streak>1?" · "+streak+"-day streak":"")))));
@@ -5607,7 +5674,7 @@ function renderStatsIOPanel(hasAttempts){
       h("p",{style:"margin:0 0 8px"},"Found "+(preview.summary?preview.summary.tests:preview.attempts.length)+" tests, "+(preview.summary?preview.summary.answered:"?")+" answers, exported "+exportedDate+(preview.student&&preview.student.name?" by "+preview.student.name:"")+"."),
       h("div",{class:"actions"},
         h("button",{class:"btn primary",onclick:()=>applyStatsImport("merge")},"Merge (recommended)"),
-        h("button",{class:"btn",onclick:()=>applyStatsImport("replace")},"Replace everything"),
+        holdBtn("Replace everything",()=>applyStatsImport("replace")),
         h("button",{class:"btn",onclick:()=>{statsIO.importPreview=null;render();}},"Cancel")));
   }
   return h("section",{class:"panel",style:"display:flex;flex-direction:column;gap:10px"},
@@ -6121,7 +6188,13 @@ function renderMockExam(){
     h("div",{class:"row"},
       h("button",{class:"btn small"+(flagged?" mock-flagged":""),onclick:mockFlag},flagged?"★ Flagged":"☆ Flag for review"),
       h("button",{class:"btn small",onclick:()=>{mockRun.navOpen=!mockRun.navOpen;render();}},mockRun.navOpen?"Hide navigator":"Navigator")));
-  const kids=[head];
+  const answeredN=mockRun.list.length-unansweredCount, flaggedN=mockRun.list.filter(x=>mockRun.flags[x.k]).length, N=mockRun.list.length;
+  const prog=h("div",{class:"mprog"},
+    h("div",{class:"mprog-bar",role:"progressbar","aria-label":"Questions answered","aria-valuemin":"0","aria-valuemax":String(N),"aria-valuenow":String(answeredN)},
+      h("i",{style:"width:"+(answeredN/N*100)+"%"}),h("b",{style:"left:"+((mockRun.i+.5)/N*100)+"%","aria-hidden":"true"})),
+    h("div",{class:"mprog-txt"},h("span",{},h("b",{},String(answeredN))," answered"),h("span",{},h("b",{},String(unansweredCount))," left"),
+      flaggedN?h("span",{},h("b",{},String(flaggedN))," flagged"):null));
+  const kids=[head,prog];
   if(mockRun.navOpen) kids.push(renderMockNavigator());
   kids.push(speakBtn("mock|"+mockRun.i,"#view .qtext,#view .xf,#view .opts","question"));
   if(q.pbq){
@@ -6135,11 +6208,11 @@ function renderMockExam(){
   kids.push(h("div",{class:"opts"},it.order.map((oi,pos)=>
     h("button",{class:"opt"+(answered===oi?" mock-picked":""),onclick:()=>{mockAnswer(oi);render();}},h("span",{class:"k"},pos+1),h("span",{},q.o[oi])))));
   }
-  kids.push(h("div",{class:"actions",style:"justify-content:space-between"},
+  kids.push(h("div",{class:"actions mock-actions"},
     h("div",{class:"row"},
-      h("button",{class:"btn",disabled:mockRun.i===0?true:null,onclick:()=>mockGoto(mockRun.i-1)},"← Previous"),
-      h("button",{class:"btn",disabled:mockRun.i===mockRun.list.length-1?true:null,onclick:()=>mockGoto(mockRun.i+1)},"Next →")),
-    h("button",{class:"btn primary",onclick:()=>submitMock(false)},"Submit exam")));
+      h("button",{class:"btn",disabled:mockRun.i===0?true:null,"aria-label":"Previous question",onclick:()=>mockGoto(mockRun.i-1)},h("span",{class:"lbl-full"},"← Previous"),h("span",{class:"lbl-short"},"← Back")),
+      h("button",{class:"btn",disabled:mockRun.i===mockRun.list.length-1?true:null,"aria-label":"Next question",onclick:()=>mockGoto(mockRun.i+1)},"Next →")),
+    h("button",{class:"btn primary",onclick:()=>submitMock(false)},h("span",{class:"lbl-full"},"Submit exam"),h("span",{class:"lbl-short"},"Submit"))));
   if(mockRun.confirmOpen) kids.push(h("div",{class:"panel",style:"border-color:var(--bad)"},
     h("p",{},"Submit this exam? "+(unansweredCount?unansweredCount+" question"+(unansweredCount>1?"s are":" is")+" still unanswered.":"Every question is answered.")),
     h("div",{class:"actions"},
@@ -6161,7 +6234,7 @@ function renderMockResult(){
   return h("div",{style:"display:flex;flex-direction:column;gap:16px"},
     h("section",{class:"panel"},
       h("div",{class:"eyebrow"},TRACK[mockRun.track]+" mock · saved"),
-      h("h2",{style:"margin:6px 0"},r.pointsMax&&r.pointsMax!==r.n?r.pct+"% · "+r.points+" of "+r.pointsMax+" points":r.pct+"% · "+fmtPts(r.score)+" / "+r.n+" correct"),
+      h("h2",{style:"margin:6px 0"},h("span",{class:"tabnum","data-count-to":String(r.pct),"data-count-from":"0","data-count-key":"mock|"+(r.ts||r.taken||r.pct)},String(r.pct)),r.pointsMax&&r.pointsMax!==r.n?"% · "+r.points+" of "+r.pointsMax+" points":"% · "+fmtPts(r.score)+" / "+r.n+" correct"),
       r.pointsMax&&r.pointsMax!==r.n?h("p",{class:"muted",style:"margin:0"},r.n+" questions. Multi-part questions score one point per correct selection, so there are more points than questions."):null,
       h("p",{class:"muted",style:"margin:0"},"Time used: "+Math.round(r.ms/60000)+(r.durationLimitMs?" of "+Math.round(r.durationLimitMs/60000)+" minutes":" minutes (no time limit)")+(r.unanswered?" · "+r.unanswered+" left unanswered":"")),
       h("p",{style:"font-weight:600;margin:10px 0 0"},mockVerdict(r.pct)),
@@ -6191,7 +6264,7 @@ function renderMockResultStrict(){
   return h("div",{style:"display:flex;flex-direction:column;gap:16px"},
     h("section",{class:"panel"},
       h("div",{class:"eyebrow"},TRACK[mockRun.track]+" mock · exam conditions · saved"),
-      h("h2",{style:"margin:6px 0"},r.pointsMax&&r.pointsMax!==r.n?r.pct+"% · "+r.points+" of "+r.pointsMax+" points":r.pct+"% · "+fmtPts(r.score)+" / "+r.n+" correct"),
+      h("h2",{style:"margin:6px 0"},h("span",{class:"tabnum","data-count-to":String(r.pct),"data-count-from":"0","data-count-key":"mock|"+(r.ts||r.taken||r.pct)},String(r.pct)),r.pointsMax&&r.pointsMax!==r.n?"% · "+r.points+" of "+r.pointsMax+" points":"% · "+fmtPts(r.score)+" / "+r.n+" correct"),
       r.pointsMax&&r.pointsMax!==r.n?h("p",{class:"muted",style:"margin:0"},r.n+" questions. Multi-part questions score one point per correct selection, so there are more points than questions."):null,
       h("p",{class:"muted",style:"margin:0"},"Time used: "+Math.round(r.ms/60000)+(r.durationLimitMs?" of "+Math.round(r.durationLimitMs/60000)+" minutes":" minutes (no time limit)")+(r.unanswered?" · "+r.unanswered+" left unanswered":"")),
       h("p",{style:"font-weight:600;margin:10px 0 0"},mockVerdict(r.pct)),
@@ -6730,7 +6803,7 @@ function runFx(){
   });
   document.querySelectorAll(".btn.primary,.opt:not([disabled])").forEach(e=>e.setAttribute("data-eh-click",""));
 }
-function render(){ renderCore(); runFx(); speakAfterRender(); }
+function render(){ renderCore(); runFx(); try{ countUps(); }catch(e){} speakAfterRender(); }
 function renderCore(){
   applySkin();
   document.body.classList.toggle("scene-arena",ui.tab==="game");
