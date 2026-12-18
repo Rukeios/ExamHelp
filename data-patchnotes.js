@@ -6,7 +6,9 @@ window.PATCHNOTES = [
 { v:"4.5.0", date:"2026-12-18", title:"A fresh batch of CCST scenarios", tag:"content", items:[
   "55 more exam-style CCST questions with new scenarios, across all six domains. That makes 110 in all.",
   "13 more on addressing: usable ranges, host counts, which address can't be assigned, same-subnet checks, and IPv6 formats.",
-  "The CCST mock now has 24 of these harder questions out of 50, and it picks ones you haven't answered yet."
+  "The CCST mock now has 24 of these harder questions out of 50, and it picks ones you haven't answered yet.",
+  "New Privacy page (link in the footer): no accounts, no cookies, and your progress stays on your device.",
+  "A proper \"page not found\" screen that sends you back to studying, and better link previews when you share the site."
 ]},
 
 { v:"4.4.1", date:"2026-12-17", title:"Scenario questions look like the rest", tag:"fix", items:[
