@@ -3,6 +3,11 @@
 // tag: "feature" | "content" | "fix" | "balance"
 window.PATCHNOTES = [
 
+{ v:"4.6.2", date:"2026-12-18", title:"One exam at a time", tag:"change", items:[
+  "The study plan picker now lists each exam on its own: SC-900, Security+ and CCST Networking. The combined SC-900 + Security+ plan is no longer offered.",
+  "Already on the combined plan? Nothing changes for you, and switching exams never deletes your progress."
+]},
+
 { v:"4.6.1", date:"2026-12-18", title:"No more Google Fonts", tag:"fix", items:[
   "The Subnet Lab and the class roster now use fonts served from this site instead of Google Fonts, so opening them no longer contacts Google.",
   "The Privacy page is updated to match."
