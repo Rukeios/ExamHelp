@@ -3,6 +3,15 @@
 // tag: "feature" | "content" | "fix" | "balance"
 window.PATCHNOTES = [
 
+{ v:"4.6.0", date:"2026-12-18", title:"UI and UX pass", tag:"design", items:[
+  "Your picked answer is obvious now: a solid stripe, a filled number and a \"Your answer\" tag.",
+  "Mock exams show a progress bar with how many questions you've answered, how many are left and how many you've flagged.",
+  "During a mock, Previous, Next and Submit stay pinned at the bottom of the screen, so they never scroll out of reach on long questions.",
+  "The accessibility button keeps a visible label on phones (\"Display\") instead of a bare icon.",
+  "Actions that wipe progress (prestige, restarting the campaign, replacing everything from an import) now need a press-and-hold, so one stray tap can't erase anything.",
+  "A check mark draws itself on the right answer, and XP and mock scores count up. All of it switches off with Calm mode or your device's reduce-motion setting."
+]},
+
 { v:"4.5.0", date:"2026-12-18", title:"A fresh batch of CCST scenarios", tag:"content", items:[
   "55 more exam-style CCST questions with new scenarios, across all six domains. That makes 110 in all.",
   "13 more on addressing: usable ranges, host counts, which address can't be assigned, same-subnet checks, and IPv6 formats.",
