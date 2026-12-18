@@ -14,19 +14,18 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/brand/favicon-32.png">
 <meta name="theme-color" content="#0a2540">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
 <style>
+/* 4.6.1: fonts are served from this site (assets/fonts, SIL OFL), not Google Fonts */
+@font-face{font-family:"IBM Plex Sans";src:url("../assets/fonts/plex-sans-var.woff") format("woff");font-weight:400 700;font-style:normal;font-display:swap}
 /* VOICE: a coach at a whiteboard: short sentences, one step at a time, no fluff.
    IDEA: an address worksheet: the IP laid out as 32 bits, then the blocks it falls into.
    PICTURE: the live calculator: bit strip (network sky, host pink) over a strip of address blocks.
-   COLOUR and TYPE: deep sea ground, sky for network, signal pink for host; Hanken Grotesk 300 large + Hanken Grotesk.
+   COLOUR and TYPE: deep sea ground, sky for network, signal pink for host; IBM Plex Sans (self-hosted).
    LAYOUT: three strips on one axis: calculator (tallest), the method and drill, then the quizzes. */
 :root{color-scheme:dark;--bg:#0a2540;--panel:#0f3157;--panel2:#13396a;--line:rgba(143,211,255,.22);--ink:#fff;--mute:#b4cbe0;--sky:#8fd3ff;--pink:#ff5c8a;--ok:#7be0b0}
 :root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 .wrap{max-width:1240px;margin:0 auto}
